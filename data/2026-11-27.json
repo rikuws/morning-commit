@@ -1,0 +1,101 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 50",
+  "date_long": "Friday, 27 November 2026",
+  "date_slug": "2026-11-27",
+  "lead": {
+    "kicker": "CHINA · CHIPS · DISTILLATION",
+    "headline": "Chip curbs and the distillation crackdown are slowing China's next frontier models, Reuters reports",
+    "summary": "Z.AI planned to ship its roughly 3-trillion-parameter GLM-5.5 this month but hasn't, held up partly by better anti-distillation safeguards; a new US rule on overseas compute could push it into Q1 2027 or later. Moonshot expects the gap between major releases could double from six months to a year if it loses overseas compute. Anthropic said in September it saw nearly 200 million Claude exchanges tied to suspected distillation campaigns. The cheap-but-competitive Chinese model pipeline is the advantage at stake.",
+    "source": "Reuters (via Investing.com)",
+    "url": "https://www.investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154"
+  },
+  "number_of_day": {
+    "value": "40%",
+    "label": "How much faster ChatGPT users now hit their GPT-6.2 Astra limits for the same work, after OpenAI fixed a launch billing error (Sol: 25%).",
+    "source": "The Next Web",
+    "url": "https://thenextweb.com/news/openai-billing-mistake-gpt-6-2-usage-limits"
+  },
+  "news": [
+    {
+      "tag": "OPENAI · PRICING",
+      "headline": "OpenAI says GPT-6.2 was accidentally discounted at launch, and the fix eats into your usage",
+      "summary": "Thibault Sottiaux said Astra and Sol usage was wrongly discounted since the 17 November launch. No retroactive charges; Go, Plus, Pro and Business get one banked reset. Separately, ChatGPT's Chat and Work tabs start sharing one usage meter, with a wider rollout planned for December.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-billing-mistake-gpt-6-2-usage-limits"
+    },
+    {
+      "tag": "INFERENCE · OPEN SOURCE",
+      "headline": "Tencent open-sources DFly2, a speculative-decoding drafter with no KV cache of its own",
+      "summary": "The 0.85B, 5-layer drafter reuses the target model's sparse KV cache, so draft memory doesn't compete with concurrency in long-context agent serving. Tencent reports up to 81% more throughput on DeepSeek-V4.1-Flash at 64K context; the smallest gain is 3.9%.",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/"
+    },
+    {
+      "tag": "NORDIC · FUNDING",
+      "headline": "Oslo's Audun raises $3M from YC and Alliance VC for AI-native debt collection",
+      "summary": "Audun automates routine case handling and tries to catch payment problems before they reach collections. CEO Jacob Hambro expects agents on both sides of the customer relationship to settle payment issues between them.",
+      "source": "Tech.eu",
+      "url": "https://tech.eu/2026/11/26/audun-raises-3m-to-modernise-debt-collection-with-ai/"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "dax",
+      "handle": "@thdxr",
+      "likes": 1760,
+      "reposts": 51,
+      "time": "Thu 21:25",
+      "text": "if you are developing an open weight model the game is to endure all financial pain and figure out how to keep going so you can saturate the market\n\nunfortunately most model makers are tapping out and will be adding commercial restrictions over the next six months\n\nthey will try",
+      "why": "A prediction worth tracking, given today's lead on Chinese labs losing compute and distillation access.",
+      "url": "https://x.com/thdxr/status/2126034662187581563"
+    },
+    {
+      "name": "Mitchell Hashimoto",
+      "handle": "@mitchellh",
+      "likes": 2518,
+      "reposts": 120,
+      "time": "Thu 22:17",
+      "text": "Rex is live in the App Store. It requires a Rex Server running on another device so maybe a hint that a full public release is imminent… in the meantime enjoy the startup animation and screenshots. 😎",
+      "why": "Follow-up to Wednesday's restart-resume protocol: the Rex client is now in the App Store.",
+      "url": "https://x.com/mitchellh/status/2126047712596631876"
+    },
+    {
+      "name": "swyx",
+      "handle": "@swyx",
+      "likes": 561,
+      "reposts": 24,
+      "time": "Thu 17:05",
+      "text": "the amount of saas founders having to refound their decade+ old company is visibly going up in the timeline and 1) its causing a reckoning with lazy saas lockin business models, 2) it’s kinda cool that we all get to see them work thru this problem live",
+      "why": "A useful frame for consultancy work: old SaaS lock-in is getting rebuilt in public.",
+      "url": "https://x.com/swyx/status/2125969097276178943"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "likes": 417,
+      "reposts": 31,
+      "time": "Fri 04:32",
+      "text": "We have the ability to cheaply provide the equivalent of very good personalized human help in any language to anyone with a cellphone.\n\nThis suggests some wicked problems in education, healthcare, development, etc. might now be tractable. I don't see enough ambition to solve them",
+      "why": "A short push to aim models at big public problems, not just better autocomplete.",
+      "url": "https://x.com/emollick/status/2126142028060795261"
+    }
+  ],
+  "inspiration": {
+    "title": "Vase",
+    "creator": "Gunnel Nyman",
+    "year": "1950s",
+    "caption": "An amber teardrop with rows of tiny trapped air bubbles, cased in thick smoky glass. Finnish modernism getting a lot out of one form.",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1993.169/1993.169_web.jpg",
+    "width": 549,
+    "height": 900,
+    "image_alt": "A tall, tapered clear-grey glass vase with an amber teardrop-shaped core dotted with rows of small bubbles",
+    "credit": "The Cleveland Museum of Art",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://clevelandart.org/art/1993.169"
+  },
+  "footer": "Compiled 27 Nov 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
