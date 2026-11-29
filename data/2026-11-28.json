@@ -1,0 +1,105 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 51",
+  "date_long": "Saturday, 28 November 2026",
+  "date_slug": "2026-11-28",
+  "lead": {
+    "kicker": "OPENAI · APPLE · HARDWARE",
+    "headline": "OpenAI countersues Apple, saying a rehired engineer walked off with its device roadmap",
+    "summary": "In counterclaims filed Friday in California federal court, OpenAI says Apple rehired an employee who spent six months at OpenAI with access to a new device and its future hardware plans, and that Apple pressured suppliers not to work on OpenAI devices that could \"outcompete Apple on what Apple views as its own turf.\" It says 400 people have left Apple for OpenAI so far. Apple calls the filing \"a transparent attempt to distract\" from its July trade-secrets suit.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+  },
+  "number_of_day": {
+    "value": "400",
+    "label": "Employees who have left Apple for OpenAI so far, according to OpenAI's Friday court filing.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+  },
+  "news": [
+    {
+      "tag": "DEV TOOLS · VS CODE",
+      "headline": "VS Code 1.148 lets agents keep working after you close the window",
+      "summary": "Agents now start responding about 30% faster on the new Agent Host architecture. A preview keeps the machine awake while agents run. Agents can also spin up Ubuntu Dev Containers without a config file, and reusable sandbox profiles set per-host restrictions. Shell auth prompts are answered in chat, and the credentials never reach the model.",
+      "source": "Techzine",
+      "url": "https://www.techzine.eu/news/devops/146111/microsoft-gives-ai-agents-more-autonomy-in-vs-code/"
+    },
+    {
+      "tag": "NVIDIA · EXPORT CONTROLS",
+      "headline": "A Blackwell GB300 rack turns up in a Shanghai data centre tied to Alice Huang",
+      "summary": "Bloomberg found a GB300 NVL72 pledged as collateral for a ~$14M loan at the Yangtze River Delta Project, and traced its serial to Gigabyte. Bloomberg says it has no evidence that Megaspeed diverted the hardware itself. Jensen Huang testifies before Congress on 3 December.",
+      "source": "Engadget (via Bloomberg)",
+      "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/"
+    },
+    {
+      "tag": "MARKETS · ANTHROPIC",
+      "headline": "Anthropic jumps 11% on Black Friday, back above its $83 IPO price",
+      "summary": "Shares closed at $91.88 in the shortened session, the stock's best day since listing, after hitting a low of $73.85 on Wednesday. There was no company news behind the move. Tech rallied broadly after Thanksgiving.",
+      "source": "Stock Analysis",
+      "url": "https://stockanalysis.com/news/anthropic-jumps-11-percent-back-above-ipo-price/"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "Guillermo Rauch",
+      "handle": "@rauchg",
+      "likes": 3683,
+      "reposts": 278,
+      "time": "Fri 22:41",
+      "text": "https://unkernel.dev is absolutely unreal. It runs a full Linux kernal and distro in a browser tab. No tricks. The full thing. It can run coding agents, it can even run Chrome inside Chrome 🤯 and it's… fast!?",
+      "why": "A real Linux kernel compiled to WebAssembly: a zero-install sandbox for agents, right in the tab.",
+      "url": "https://x.com/rauchg/status/2126416223592473046"
+    },
+    {
+      "name": "Eugene Yan",
+      "handle": "@eugeneyan",
+      "likes": 15,
+      "reposts": 2,
+      "time": "Sat 02:08",
+      "text": "we predicted agent traffic would surpass human traffic, but when exactly did it happen? looking at my site: \n\n• agent traffic 3x human traffic\n• harnesses ~1/3 of agent traffic (20 claude, 8 goog, 8 meta)\n• search engines are <10%\n• lots of fake browsers (79)—what are these?",
+      "why": "Real numbers from one site: agents already outnumber human readers 3 to 1. Worth a look at your own logs.",
+      "url": "https://x.com/eugeneyan/status/2126468146265743871"
+    },
+    {
+      "name": "DHH",
+      "handle": "@dhh",
+      "likes": 1910,
+      "reposts": 42,
+      "time": "Fri 22:42",
+      "text": "Spent some time optimizing Omarchy for a 4GB RAM ceiling today. It's surprisingly doable. Bunch of apps, YouTube, etc. Of course, there's a limit, but only because the web has turned into such a memory hungry beast. It could run 100 native apps easy.",
+      "why": "A useful counterpoint while agents eat RAM: the bloat is mostly in the web.",
+      "url": "https://x.com/dhh/status/2126416347387334812"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "likes": 249,
+      "reposts": 9,
+      "time": "Sat 05:12",
+      "text": "Outside of whatever is happening in cryptography, I suspect we are going to see more cases where AI progress in seemingly abstract fields has implications for vital technologies that most people did not realize are related.",
+      "why": "After this week's AI math results and the crypto rumours, expect abstract proofs to have practical consequences.",
+      "url": "https://x.com/emollick/status/2126514496781025710"
+    }
+  ],
+  "quick_hit": {
+    "label": "Mark your calendar",
+    "text": "Jensen Huang testifies publicly before Congress on Thursday 3 December at 10 AM ET (17:00 Helsinki).",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/"
+  },
+  "writers_corner": {
+    "category": "Tech",
+    "writer": "Simon Willison",
+    "publication": "Simon Willison's Weblog",
+    "date": "Tue 24 Nov",
+    "title": "Three LLM inflection points in twelve months",
+    "take": "A year after Opus 4.5, Simon maps three jumps: coding agents you can trust by default, \"Fable class\" proactive models, and models that suddenly get 3D and even what makes a game fun.",
+    "quote": "if you can imagine and then clearly describe a piece of software, Fable can build it.",
+    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "read_note": "8-min read + keynote video",
+    "feed_url": "https://simonwillison.net/atom/entries/"
+  },
+  "footer": "Compiled 28 Nov 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
