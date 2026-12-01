@@ -1,0 +1,124 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 54",
+  "date_long": "Tuesday, 1 December 2026",
+  "date_slug": "2026-12-01",
+  "lead": {
+    "kicker": "CRYPTOGRAPHY · ANTHROPIC · POST-QUANTUM",
+    "headline": "Anthropic's lattice papers land: a quantum attack on the maths behind ML-KEM and ML-DSA, but nothing practical",
+    "summary": "Yesterday's rumour now has papers. Anthropic used unreleased versions of Claude to find a quantum algorithm for certain lattice problems under the two NIST post-quantum standards, ML-KEM (key exchange) and ML-DSA (signatures). The new Cryptography Incident Review Group says that at today's parameter sizes the method needs far more compute than the best known attacks. IBM's Vadim Lyubashevsky, a group member: \"no practical effect on any deployed scheme\". Advice: keep migrating to post-quantum crypto, at the highest security level you can, and stay crypto-agile.",
+    "source": "IBM Think",
+    "url": "https://www.ibm.com/think/news/anthropic-claude-math-behind-quantum-safe-security"
+  },
+  "number_of_day": {
+    "value": "14 days",
+    "label": "The experimental waiting period Anthropic will now apply after training any frontier-advancing model before using it in research to improve future models. Dario Amodei calls it a small first step towards a speed limit on recursive self-improvement.",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+  },
+  "news": [
+    {
+      "tag": "AI LABS · SAFETY",
+      "headline": "Anthropic delays pretraining its next model to at least January, and OpenAI echoes calls for limits",
+      "summary": "In a new essay, Dario Amodei says the delay is proactive, not triggered by a security incident, and lays out legislative priorities. The same day, Sam Altman and Greg Brockman wrote that AI must preserve \"humanity's control over its own future\", proposing limits on how far AI should surpass human intelligence. OpenAI had paused training of its most powerful models in September.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+    },
+    {
+      "tag": "DEV TOOLS · REBRAND",
+      "headline": "Cursor is now Grok Build",
+      "summary": "Three months after SpaceX's acquisition, Cursor becomes the Grok Build desktop app and the Grok Build TUI becomes its terminal companion, with Cursor's agent harness and third-party models. The Agents Window was rewritten off the VS Code internals for managing dozens or hundreds of parallel agents, and is said to be 3x more responsive. The IDE, sessions and third-party models work as before.",
+      "source": "Grok",
+      "url": "https://grok.com/news/cursor-is-now-grok-build"
+    },
+    {
+      "tag": "PRIVACY · GOOGLE",
+      "headline": "Google lets you keep Search history without it training its AI models",
+      "summary": "Google is undoing this year's all-or-nothing policy: a new stand-alone setting opts your future Search, Maps, Shopping and similar activity out of generative-AI training while keeping your history. It rolls out globally over the coming months. The EFF and consumer groups had criticised the old setup, and a law firm opened an investigation in August.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+    },
+    {
+      "tag": "FINLAND · EU AI ACT",
+      "headline": "From tomorrow, older AI tools must machine-label what they generate too",
+      "summary": "Traficom reminds that the AI Act's grace period ends on 2 December 2026: providers of AI systems put on the market before 2 August 2026 must now mark AI-generated or edited audio, images, video and text in a machine-readable way, for example with a watermark or provenance metadata. The marking usually isn't visible to viewers, but must be checkable by technical means.",
+      "source": "Traficom",
+      "url": "https://www.traficom.fi/fi/uutiset/tekoalylla-tuotetun-sisallon-merkintavelvoite-laajenee-joulukuussa"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "OpenAI Developers",
+      "handle": "@OpenAIDevs",
+      "likes": 2220,
+      "reposts": 150,
+      "time": "Tue 00:49",
+      "text": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH.\n\nStart in the Default environment without a repo, or create an environment with a @github or @gitlab repo.",
+      "why": "Cloud agents that can click through the app they built: the step from 'tests pass' to 'I checked it works'.",
+      "url": "https://x.com/OpenAIDevs/status/2127535412822659537"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "likes": 654,
+      "reposts": 66,
+      "time": "Tue 00:21",
+      "text": "I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to solve the problem of multiplayer, with pros & cons.",
+      "why": "The org-level gap in AI tooling, and a fair read on the options for making agents team players.",
+      "url": "https://x.com/emollick/status/2127528579454107995"
+    },
+    {
+      "name": "dax",
+      "handle": "@thdxr",
+      "likes": 762,
+      "reposts": 9,
+      "time": "Mon 23:28",
+      "text": "working on the opencode ios app unlocked a new way of working for us\n\nit was a side project so we were like ok everyone just vibe on it and we’ll see\n\neveryday i’d use it and prompt fixes for things i ran into\n\nsome days i’d see a feature in it i hated and i’d undo whosever work",
+      "why": "What a team workflow looks like when everyone prompts the same side project from their phone.",
+      "url": "https://x.com/thdxr/status/2127515201281130579"
+    },
+    {
+      "name": "Hamel Husain",
+      "handle": "@HamelHusain",
+      "likes": 102,
+      "reposts": 11,
+      "time": "Mon 22:24",
+      "text": "How much should we trust AI benchmarks? It’s well known that sometimes those involved with making benchmarks sell data which invites moral hazard.\n\nOn the other hand, some benchmarks provide useful signal and contribute to advancing AI capabilities with datasets and environments.",
+      "why": "A balanced take on benchmark trust from the evals crowd: moral hazard is real, but so is the signal.",
+      "url": "https://x.com/HamelHusain/status/2127498995279020157"
+    },
+    {
+      "name": "Gergely Orosz",
+      "handle": "@GergelyOrosz",
+      "likes": 3373,
+      "reposts": 80,
+      "time": "Mon 21:22",
+      "text": "It’s done: SpaceX has officially thrown away the Cursor brand\n\nIt was always a matter of time - still don’t know why they did it, given Grok a much more negative dev brand than Cursor",
+      "why": "The developer-brand view of the Cursor rename, from someone who tracks how engineers pick tools.",
+      "url": "https://x.com/GergelyOrosz/status/2127483428991914294"
+    }
+  ],
+  "quick_hit": {
+    "label": "SECURITY",
+    "text": "Canada says hackers using AI-enabled tools got into government networks in recent weeks, and some public web pages may go offline while patches are applied.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/"
+  },
+  "inspiration": {
+    "title": "Eighteen Views of Rome: The Piazza Farnese",
+    "creator": "Lieven Cruyl",
+    "year": "1664",
+    "caption": "A Flemish draughtsman's ink-and-wash view of Michelangelo's Palazzo Farnese, whose heavy top cornice juts out over the square almost like sculpture.",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1943.257.a/1943.257.a_web.jpg",
+    "width": 1136,
+    "height": 893,
+    "image_alt": "Pen-and-wash drawing of a wide Roman piazza with the long palace facade of the Palazzo Farnese, two fountains and small figures in the foreground",
+    "credit": "The Cleveland Museum of Art",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://clevelandart.org/art/1943.257.a"
+  },
+  "footer": "Compiled 1 Dec 2026, ~08:15 Helsinki time. X posts come from two X searches (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
