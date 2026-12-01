@@ -1,0 +1,106 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 53",
+  "date_long": "Monday, 30 November 2026",
+  "date_slug": "2026-11-30",
+  "lead": {
+    "kicker": "CRYPTOGRAPHY · AI LABS · RUMOURS",
+    "headline": "21 cryptographers set up an incident review group as talk of an AI cryptanalysis breakthrough grows",
+    "summary": "The Cryptography Incident Review Group, with experts from Stanford, MIT and Johns Hopkins, advises \"on how to disclose a break, communicate with those affected, and plan for cryptographic resilience\". Its site lists a \"Forthcoming statement\" that isn't out yet. Scott Aaronson repeats that AI labs will soon release a \"breakthrough in theoretical cryptanalysis\", but says deployed cryptosystems aren't in immediate danger. Anthropic's Steve Weis, who shared the link, says the group has nothing to do with Anthropic. Nothing has been shown to break deployed encryption.",
+    "source": "The Decoder",
+    "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+  },
+  "number_of_day": {
+    "value": "100 000",
+    "label": "Finnish women in a planned randomised trial of AI-assisted mammography reading (Transpara), led by Tampere University Hospital's imaging centre with Terveystalo and the Finnish Cancer Registry. A 5,000-woman pilot comes first.",
+    "source": "AI Uutiset",
+    "url": "https://aiuutiset.fi/vantaa-ja-kerava-kokeilevat-tekoalya-rintasyopaseulonnassa/"
+  },
+  "news": [
+    {
+      "tag": "AI · HISTORY",
+      "headline": "GPT-6.2 Astra names the artist of an anonymous 1808 sketchbook in 22 minutes",
+      "summary": "Historian Mark Humphries had spent years on a Yale sketchbook of a Montreal–Fort William trip. The model ruled out both of his candidates and pointed to the vicomte de Chabot, an exiled French aristocrat in the British Army. A travel diary then confirmed it. Historians are split on whether this is their \"math moment\" or just good document-finding.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+    },
+    {
+      "tag": "VIBE CODING · SHUTDOWN",
+      "headline": "Rocket, India's Lovable and Replit rival, shuts down on 31 December",
+      "summary": "Investors cancelled a planned round after the CEO's serious heart condition in September, leaving a couple of months of runway. Moneycontrol reported that due diligence put ARR in the single-digit millions, against about $60M shown to investors. Rocket disputes that. Users should download their code and data before the end of the year.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    },
+    {
+      "tag": "SECURITY · AGENTS",
+      "headline": "College Board links its breach to the open-source ARTEX agentic pentest tool",
+      "summary": "Attackers got into account creation and the CSS Profile financial-aid system, exposing names and emails for a \"small subset\" of accounts. Both systems are offline just before 1 December aid deadlines. The entry point was reportedly a logic flaw in a professional sign-up page, found by the tool, not a person. Worth checking your own sign-up and reset flows.",
+      "source": "AI Briefing",
+      "url": "https://aibriefing.io/brief/2026-11-29/"
+    },
+    {
+      "tag": "FINLAND · HEALTH AI",
+      "headline": "Vantaa and Kerava join Finland's national AI breast-screening study",
+      "summary": "The wellbeing services county approved the research. First, AI reads mammograms as a third reader next to two radiologists. Later, women are randomised into AI-assisted or normal screening. Fimea has approved Transpara for the study. If results are good, AI reading could join Finland's screening programme. Start dates differ between sources.",
+      "source": "AI Uutiset",
+      "url": "https://aiuutiset.fi/vantaa-ja-kerava-kokeilevat-tekoalya-rintasyopaseulonnassa/"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "likes": 369,
+      "reposts": 20,
+      "time": "Mon 02:56",
+      "text": "The AI Labs have been very, very good at predicting the future of AI development but there’s no reason to suspect they will be especially skilled at predicting its implications, especially as you move away from alignment/existential risk to AI’s other impacts on society and work.",
+      "why": "A useful filter for lab forecasts: trust them on capabilities, much less on what it all means for work.",
+      "url": "https://x.com/emollick/status/2127205101341442452"
+    },
+    {
+      "name": "Simon Willison",
+      "handle": "@simonw",
+      "likes": 168,
+      "reposts": 13,
+      "time": "Mon 02:37",
+      "text": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on kākāpō breeding season",
+      "why": "A long-form listen for the commute, covering most of this week's agent topics.",
+      "url": "https://x.com/simonw/status/2127200261739618540"
+    },
+    {
+      "name": "Hamel Husain",
+      "handle": "@HamelHusain",
+      "likes": 33,
+      "reposts": 1,
+      "time": "Mon 07:28",
+      "text": "Verification and evals are going to be what's left as agents become more capable.",
+      "why": "A one-line thesis from the evals book co-author, and a good fit with Claude Ship and auto-approvals.",
+      "url": "https://x.com/HamelHusain/status/2127273596116771080"
+    },
+    {
+      "name": "Harrison Chase",
+      "handle": "@hwchase17",
+      "likes": 86,
+      "reposts": 4,
+      "time": "Mon 01:22",
+      "text": "This doesn’t exist yet, but this is where persistent agents are going",
+      "why": "LangChain's CEO points at long-running agents that keep state, not one-off chat sessions.",
+      "url": "https://x.com/hwchase17/status/2127181340609335780"
+    }
+  ],
+  "writers_corner": {
+    "category": "Philosophy",
+    "writer": "Adam Mastroianni",
+    "publication": "Experimental History",
+    "date": "Tue 24 Nov",
+    "title": "Everything I know about writing",
+    "take": "Writing is fitting an awkward idea through obstacles, and the useful kind of frustration is trying many versions quickly, not staring at the page.",
+    "quote": "It’s maneuvering an awkwardly sized idea into someone’s head.",
+    "url": "https://www.experimental-history.com/p/everything-i-know-about-writing",
+    "read_note": "free intro, paywalled after",
+    "feed_url": "https://www.experimental-history.com/feed"
+  },
+  "footer": "Compiled 30 Nov 2026, ~08:05 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
