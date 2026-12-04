@@ -1,0 +1,112 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 55",
+  "date_long": "Wednesday, 2 December 2026",
+  "date_slug": "2026-12-02",
+  "lead": {
+    "kicker": "OPEN WEIGHTS · AWS · CODING AGENTS",
+    "headline": "Amazon ships Ergo, its first open-weight model: 1.1T parameters, built for coding agents",
+    "summary": "Announced at re:Invent, Ergo is a 1.1-trillion-parameter mixture-of-experts model (55B active, 1M-token context) aimed at software engineering and long-running agent work. Weights are on Hugging Face and can be served with SGLang or vLLM, though it's tuned for Amazon's own Trainium chips. On Bedrock it runs at 400+ output tokens per second for $1/$3 per million input/output tokens, with a 'turbo mode' AWS says tops 2,000 tokens/s. The pitch to enterprises: keep your prompts and data, your 'context exhaust', away from proprietary model makers.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  "number_of_day": {
+    "value": "5 months",
+    "label": "How long the UK AI Security Institute spent designing and securing its 'Zero Energy' cyber range. OpenAI's GPT-6.2 Astra and GPT-6 Astra solved it the first time it was used, on every attempt.",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test"
+  },
+  "news": [
+    {
+      "tag": "SECURITY · AI EVALS",
+      "headline": "UK AISI: OpenAI's newest models hack a hardened network with no planted weak spot",
+      "summary": "The AI Security Institute's new range mimics a research company's IT network and, unlike its earlier one, had no deliberately vulnerable route. With public-model cyber safeguards switched off, GPT-6.2 Astra and GPT-6 Astra broke in every time, testing hypotheses and building their own tools. July's GPT-5.6 Sol failed every run. AISI sees 'no evidence' of a slowdown.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test"
+    },
+    {
+      "tag": "AGENTS · GOVERNANCE",
+      "headline": "AWS Greenlight turns company policy into rules agents can't talk their way around",
+      "summary": "Now in preview, Greenlight uses automated reasoning to turn policies into deterministic rules, flags gaps and conflicts, and enforces them outside the agent, so a wrong decision still gets blocked. Alongside it: IAM identities for individual agents, and CloudWatch 'agent experiments' that give a pass/fail verdict on a new agent version before release.",
+      "source": "AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+    },
+    {
+      "tag": "OPEN MODELS · NVIDIA",
+      "headline": "Nvidia announces Nemotron 4 open models for coding and agents, with Huang restored as CEO",
+      "summary": "The multimodal family is built for long-running coding and enterprise agents; Nvidia claims up to 5x throughput for Nemotron 4 Super, but that first release isn't due until early 2027. Nvidia calls itself the biggest contributor to Hugging Face, which it agreed to buy in September for nearly $13B.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+    },
+    {
+      "tag": "FINLAND · AI POLICY",
+      "headline": "A free two-hour 'tekoälypassi' opens to everyone, and a proposal for Suomi.fi mandates for AI agents",
+      "summary": "The free online course, part of PM Orpo's AI review, comes in Finnish, Swedish, English and plain Finnish and helps spot AI scams. The review also notes that agents can already act through a user's bank-ID session without authorities knowing, and proposes giving agents a Suomi.fi authorisation that can be limited to set tasks and revoked.",
+      "source": "Aamulehti",
+      "url": "https://www.aamulehti.fi/uutiset/art-2000012448673.html"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "Amjad Masad",
+      "handle": "@amasad",
+      "time": "Wed 03:46",
+      "text": "Amazon is the most China-coded US tech company. Diffusion above all else, relentless cost optimization, and monetization through infrastructure.\n\nGetting into the open-weight model game makes perfect sense.",
+      "why": "A sharp one-line strategy read on why Amazon, of all companies, now ships open weights.",
+      "likes": 1538,
+      "reposts": 56,
+      "url": "https://x.com/amasad/status/2127942418897191188"
+    },
+    {
+      "name": "Simon Willison",
+      "handle": "@simonw",
+      "time": "Wed 02:19",
+      "text": "I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar of one video demo a day showcasing new features. Today: large CSV imports, which I shipped a few hours ago!",
+      "why": "A builder's advent calendar: one short Datasette demo a day, starting with a feature shipped hours earlier.",
+      "likes": 56,
+      "reposts": 1,
+      "url": "https://x.com/simonw/status/2127920438517116966"
+    },
+    {
+      "name": "OpenAI Developers",
+      "handle": "@OpenAIDevs",
+      "time": "Wed 02:17",
+      "text": "What does stacking blocks have to do with picking strawberries?\n\n@IsaiahBallah and @ihwylie of City Farmers show how Codex helped them train a robot to pick up and stack cubes, and how they designed a gripper for a much more delicate job.\n\nThe model that moves the arm runs on a @Raspberry_Pi. Codex helped label and segment the training data, clean it up, and train the model.",
+      "why": "A concrete, small-team case of a coding agent doing real ML grunt work: labelling, cleaning and training for a Pi-powered arm.",
+      "likes": 204,
+      "reposts": 16,
+      "url": "https://x.com/OpenAIDevs/status/2127920075009302701"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "time": "Wed 03:41",
+      "text": "I suspect a lot of small-time embezzlement and petty financial crimes that would have gone unnoticed or would have not been worth exploring are going to be identified once folks point LLMs at their financial records.",
+      "why": "A second-order effect of cheap LLM analysis worth thinking about: old books suddenly get audited.",
+      "likes": 408,
+      "reposts": 19,
+      "url": "https://x.com/emollick/status/2127941217732436000"
+    }
+  ],
+  "quick_hit": {
+    "label": "MARKETS",
+    "text": "Warren Buffett, Berkshire Hathaway's chairman emeritus, died on 1 December at 96, the company announced.",
+    "source": "Berkshire Hathaway",
+    "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+  },
+  "writers_corner": {
+    "category": "Design",
+    "writer": "Valerie Fuchs",
+    "publication": "The Creative Independent",
+    "date": "Tue 1 Dec",
+    "title": "On leaning into the glitches",
+    "take": "An Amsterdam engineer who came to code via creative coding says that as agents make execution cheap, understanding the problem and the people becomes the real craft.",
+    "quote": "If you don’t understand the problem, it doesn’t matter what code you write, whether it’s 1,000 lines or 50.",
+    "url": "https://thecreativeindependent.com/people/software-engineer-and-educator-valerie-fuchs-on-leaning-into-the-glitches/",
+    "read_note": "interview, ~11-min read",
+    "feed_url": "https://thecreativeindependent.com/feed.xml"
+  },
+  "footer": "Compiled 2 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
