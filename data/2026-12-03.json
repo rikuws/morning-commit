@@ -1,0 +1,100 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 56",
+  "date_long": "Thursday, 3 December 2026",
+  "date_slug": "2026-12-03",
+  "lead": {
+    "kicker": "SECURITY · CRYPTOGRAPHY · AI",
+    "headline": "NSA and CISA tell everyone to move to post-quantum crypto now, citing AI labs' discoveries",
+    "summary": "Two days after Anthropic's lattice papers, the NSA, CISA and the Office of the National Cyber Director said frontier AI companies have disclosed discoveries that 'impact the security of some cryptography currently in use'. Their assessment is that there's no immediate, widespread threat, but the NSA wants owners of national security systems to accelerate the switch to post-quantum algorithms immediately, starting with an inventory of cryptographic dependencies. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement backing the push to NIST's PQC standards.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+  },
+  "number_of_day": {
+    "value": "73%",
+    "label": "Share of human traffic to Cloudflare that is already post-quantum encrypted. Cloudflare says Anthropic's lattice results are theoretical and deployed PQC is still safe.",
+    "source": "Cloudflare Blog",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe"
+  },
+  "news": [
+    {
+      "tag": "CLAUDE · ON-PREM · AWS",
+      "headline": "Claude runs in customers' own data centres for the first time, via AWS AI Factories",
+      "summary": "Announced at re:Invent, the on-prem option comes through AI Factories (AWS-managed hardware in your building) and Bedrock, plus Claude Managed Agents for Bedrock. New Nitro v7 hardware isolates workloads so neither AWS nor Anthropic can see prompts, outputs or uploads, which Amazon says is part of why Anthropic agreed.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+      "tag": "CODING AGENTS · META",
+      "headline": "Meta launches Muse Code, a terminal coding agent that's far cheaper if Meta can train on your data",
+      "summary": "The beta agent for macOS and Linux runs on Muse Spark 1.2 and, Zuckerberg says, handles whole engineering tasks across large repos: it plans changes, writes code and validates results with multiple persistent subagents. MacRumors reports it costs up to 20x less if you let Meta train on your data.",
+      "source": "MacRumors via PulseTech",
+      "url": "https://pulsetech.news/article.php?id=18642"
+    },
+    {
+      "tag": "VOICE AI · GOOGLE",
+      "headline": "Gemini 4 Live is three times faster and can watch a camera feed and speak up first",
+      "summary": "Google's new voice model adds a 'proactive video' mode for developers that flags changes in a live camera or screen feed. Aira is testing it for blind and low-vision users. Live Translate cuts wait times from over three seconds to two. Both are in AI Studio and the Live API, ahead of Google's smart glasses on 10 December.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    },
+    {
+      "tag": "FINLAND · LEGAL AI",
+      "headline": "Boulevard Tech launches Reino, an agent team for EU regulatory analysis with full sources",
+      "summary": "The Finnish company, co-founded by EU-law experts Mikko Alkio and Damien Geradin with Small Giant Games co-founder Timo Soininen, built Reino with lawyers and economists over 18 months. A planning agent routes questions to specialist agents (merger control, data protection, AI Act, energy) that search official EU and national sources, and the data stays in Europe.",
+      "source": "STT Info",
+      "url": "https://www.sttinfo.fi/tiedote/72555896/boulevard-tech-lanseeraa-reinon-asiantuntijoiden-rakentama-tekoaly-yhdistaa-oikeuden-talouden-ja-politiikan-yhdeksi-taysin-lahteistetyksi-analyysiksi?lang=fi&publisherId=69832161"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "Mitchell Hashimoto",
+      "handle": "@mitchellh",
+      "time": "Thu 01:06",
+      "text": "Tmux, zellij, screen all share the same underlying architectural design: a separation of terminal + transport + multiplexer, a screen diff based approach (render only the viewport to the user), etc. I believe this is an architectural dead end.",
+      "why": "Why Rex (now 100,000+ daily testers) ships the full pty stream to clients: native scrollback, per-client scrolling and no leader keys.",
+      "likes": 1197,
+      "reposts": 54,
+      "url": "https://x.com/mitchellh/status/2128264539456278960"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "time": "Thu 05:58",
+      "text": "There are few better ways to feel the acceleration than not checking X for six hours and then opening the app to see the cryptography alert and four new research papers that all seem important on AI and new products and insider rumors and...",
+      "why": "Sums up this week's pace, with the crypto alert at the top of the pile.",
+      "likes": 314,
+      "reposts": 8,
+      "url": "https://x.com/emollick/status/2128337936542253340"
+    },
+    {
+      "name": "@levelsio",
+      "handle": "@levelsio",
+      "time": "Thu 06:23",
+      "text": "I used to write only PHP and jQuery, now my new sites/apps are often written in TypeScript, Node, Python, Rust and even C! … Language is mostly irrelevant now as AI will just pick whichever fits a project best",
+      "why": "A famously one-stack indie hacker says agents have made him polyglot.",
+      "likes": 214,
+      "reposts": 7,
+      "url": "https://x.com/levelsio/status/2128344296235704742"
+    },
+    {
+      "name": "Simon Willison",
+      "handle": "@simonw",
+      "time": "Thu 02:25",
+      "text": "Today's video is a demo of Datasette Charts - the new charting library for Datasette which suggests charts automatically based on the shape of your data",
+      "why": "A practical new tool: point it at data and it proposes the chart.",
+      "likes": 62,
+      "reposts": 1,
+      "url": "https://x.com/simonw/status/2128284377268515188"
+    }
+  ],
+  "quick_hit": {
+    "label": "CHATGPT",
+    "text": "OpenAI's proactive 'dots' assistants are now on ChatGPT Plus worldwide and available in the EEA, UK and Switzerland, so they're open to Finnish users too.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+  },
+  "footer": "Compiled 3 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
