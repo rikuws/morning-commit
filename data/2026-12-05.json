@@ -1,0 +1,108 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 58",
+  "date_long": "Saturday, 5 December 2026",
+  "date_slug": "2026-12-05",
+  "lead": {
+    "kicker": "FRONTIER LABS · PACING",
+    "headline": "Anthropic publishes its pretraining loss curve and answers OpenAI: loss alone is a poor brake on AI progress",
+    "summary": "Replying to OpenAI chief scientist Jakub Pachocki's proposal for 'common limits' based on pretraining loss, Anthropic's Jared Kaplan shared Anthropic's own loss curve next to OpenAI's. He welcomes shared pacing measures but lists three drawbacks: loss misses the big capability gains from RL, it is easy to game, and capping only pretraining would push labs into more RL, possibly a riskier path. Broader capability indices like Epoch's ECI are harder to game, he argues.",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+  },
+  "number_of_day": {
+    "value": "< 1e26",
+    "label": "FLOPs used to train most of the Claude models Anthropic released this year, including frontier-pushing ones, per Jared Kaplan. Often considerably less.",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+  },
+  "news": [
+    {
+      "tag": "OPEN WEIGHTS · DEEPSEEK",
+      "headline": "DeepSeek's new risk policy says its frontier-level models may not get open weights",
+      "summary": "The policy grades each model L1–L3 in four areas: cyber, chem/bio, manipulation and loss of control. L1 models (below the best open models) can ship openly; L2 needs red-line analysis, testing with service-layer safeguards off and ethics-committee sign-off; L3 frontier models stay closed unless a documented safety margin exists.",
+      "source": "Technology.org",
+      "url": "https://www.technology.org/2026/12/04/deepseek-risk-policy-l1-l2-l3-open-weight-release-limits/"
+    },
+    {
+      "tag": "BUSINESS · OPENAI",
+      "headline": "OpenAI's annualized revenue is reportedly stuck at about $50B despite the GPT-6.2 launch",
+      "summary": "Per the WSJ, revenue was roughly flat from September to the end of November, short of OpenAI's Q4 projections. A launch billing bug that discounted GPT-6.2 usage didn't help. CFO Sarah Friar touted a $3B ad run rate, but annualized from a single day: Cyber Monday.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+      "tag": "INFERENCE · FUJITSU",
+      "headline": "Fujitsu says PHOTON converts open transformer models to run up to 10x faster",
+      "summary": "The architecture reads text hierarchically in meaningful units to cut compute and memory at inference; Fujitsu measured ~10x throughput on ~1M-token parallel workloads. It also trained PHOTON 35B A3B from scratch, claiming parity with Gemma 4 26B A4B on 26 benchmarks. Customer trials started this week.",
+      "source": "Fujitsu",
+      "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02"
+    },
+    {
+      "tag": "FINLAND · IPO",
+      "headline": "Helsinki's Varjo starts trading on Nasdaq First North",
+      "summary": "The VR headset maker, now focused on defence training and simulation, listed on 4 December with anchor investors including Axon, Varma and Ilmarinen. Varjo says 19 of the 20 largest defence and aerospace companies use its tech, and it's in 120+ simulation programmes across NATO and partner forces.",
+      "source": "Tesi",
+      "url": "https://tesi.fi/en/news-item/varjo-first-north-ipo/"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "dax",
+      "handle": "@thdxr",
+      "time": "Sat 01:08",
+      "text": "elevenlabs feedback: … why is there any seat based billing. we are paying for usage. … the MCP has 300 tools. opencode can handle this no problem now. but agents are smart and they don't need 99% of them. they do a much better job with simple tools … and then figuring out how to compose things together on their own",
+      "why": "Two lessons for anyone shipping an AI product: price on usage, and give agents a few composable tools.",
+      "likes": 1019,
+      "reposts": 9,
+      "url": "https://x.com/thdxr/status/2128989763080175847"
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "@rauchg",
+      "time": "Sat 02:24",
+      "text": "ismywebsitepostquantum.vercel.app now has an MCP and is 100/100 on is-agentic.com. It got there through just a prompt: \"make it 100% agent-friendly based on is-agentic\". Verification engineering!",
+      "why": "Give an agent a scorer to aim at and it does the rest: a neat pattern to steal.",
+      "likes": 320,
+      "reposts": 9,
+      "url": "https://x.com/rauchg/status/2129009080576745556"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "time": "Sat 04:17",
+      "text": "I bought a Muse Charm and it feels like the first device that gets the new mode of working with AI, despite the rough edges of both Muse & the device. The insistence on anthropomorphism sometimes bothers me, however. I'd prefer the computer from Star Trek to a Tamagotchi friend.",
+      "why": "An early verdict on AI hardware, and a design point: tool, not pet.",
+      "likes": 318,
+      "reposts": 3,
+      "url": "https://x.com/emollick/status/2129037300768362636"
+    },
+    {
+      "name": "Simon Willison",
+      "handle": "@simonw",
+      "time": "Sat 04:23",
+      "text": "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide. It even supports plugins!",
+      "why": "A whole Python server app running client-side: a good look at how far Pyodide has come.",
+      "likes": 48,
+      "reposts": 4,
+      "url": "https://x.com/simonw/status/2129039046647415044"
+    }
+  ],
+  "inspiration": {
+    "title": "La Revue Blanche",
+    "creator": "Pierre Bonnard",
+    "year": "1894",
+    "caption": "Bonnard's colour-lithograph poster for a Paris arts magazine: flat shapes and hand-drawn lettering doing the work of branding long before the word existed.",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2009.556/2009.556_web.jpg",
+    "width": 695,
+    "height": 893,
+    "image_alt": "Pierre Bonnard's 1894 colour lithograph poster for La Revue Blanche",
+    "credit": "The Cleveland Museum of Art",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://clevelandart.org/art/2009.556"
+  },
+  "footer": "Compiled 5 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
