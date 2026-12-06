@@ -1,0 +1,87 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 59",
+  "date_long": "Sunday, 6 December 2026",
+  "date_slug": "2026-12-06",
+  "lead": {
+    "kicker": "SECURITY · CRYPTOGRAPHY",
+    "headline": "OpenAI and Anthropic confirm their unreleased models found weaknesses in the maths behind internet crypto",
+    "summary": "In a rare joint statement, the two labs say researchers testing unreleased models separately found long-standing weaknesses in some of the cryptography that protects the internet. They reported them to the US government, which referred to them in its 2 December call to move to post-quantum crypto. NIST's post-quantum standards aren't affected and there's no immediate public threat, they say. Both are pulling their own migration forward from several years out to the first half of 2027, and aren't publishing methods or timelines.",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  "number_of_day": {
+    "value": "3.2×",
+    "label": "How much more the 16GB Raspberry Pi 5 costs than at launch: $120 in January 2025, $385 now, after four price rises driven by AI-fuelled memory shortages.",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/"
+  },
+  "news": [
+    {
+      "tag": "AI FOR MATHS · OPENAI",
+      "headline": "OpenAI says its model disproved the smooth 4D Poincaré conjecture",
+      "summary": "An unnamed internal model wrote six manuscripts with at least two constructions of 'exotic' four-spheres: shapes that are spheres topologically but not smoothly. One construction is backed by a Lean proof; the papers still await outside expert review. Nature calls it the closing chapter of a century-old saga, if confirmed.",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0"
+    },
+    {
+      "tag": "SECURITY · AGENTS",
+      "headline": "FBI warns of AI-driven attacks using the ARTEX framework, as Traficom reports agent-assisted breaches in Finland",
+      "summary": "A 5 December FBI alert describes agentic intrusions that automate everything from reconnaissance to data theft, and lists ARTEX fingerprints. US officials told the NYT that China-linked hackers likely used ARTEX against federal agencies. Finland's Kyberturvallisuuskeskus says a few breaches here used AI agents too, and advises shrinking the attack surface and keeping keys out of public repos.",
+      "source": "IC3 / Traficom",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+    },
+    {
+      "tag": "OPEN WEIGHTS · AMAZON",
+      "headline": "Amazon's Chronos-3 forecasting models take hints in plain text",
+      "summary": "The Apache 2.0 time-series family runs from 25M to 1.5B parameters and forecasts zero-shot. You can steer it with text such as 'Easter Monday next week', which Amazon says cuts forecast error by ~30% on average on its fev-text benchmark. The Large model ranks first on fev-bench, GIFT-Eval and TIME.",
+      "source": "Amazon Science",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "time": "Sun 07:30",
+      "text": "In math, the pace of discovery is over the Dario Line. He predicted 50-100 years of scientific progress in 5-10 years.\n\nThis estimate suggests the past six months in math have been the equivalent of 25 years of progress, or $1-$3B of mathematicians’ time.",
+      "why": "A rough number to go with this week's Poincaré news; the linked estimate shows its working.",
+      "likes": 46,
+      "reposts": 5,
+      "url": "https://x.com/emollick/status/2129448409635406039"
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "@rauchg",
+      "time": "Sun 04:45",
+      "text": "fx.sh has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product…",
+      "why": "Same theme as yesterday: in the agent era, the test suite is the product's speed limit.",
+      "likes": 144,
+      "reposts": 4,
+      "url": "https://x.com/rauchg/status/2129406860239520128"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "time": "Sun 05:18",
+      "text": "Frustrating thing about Google is that they have a mix of models everywhere in their products, all in different harnesses, mostly unidentified\n\nAlso means people don't get to see the frontier because they encounter some bit of Gemini 3 Flash or old Gemini Live embedded somewhere",
+      "why": "A product lesson: if users can't tell which model they're getting, they judge you by the weakest one.",
+      "likes": 187,
+      "reposts": 3,
+      "url": "https://x.com/emollick/status/2129415167314370846"
+    },
+    {
+      "name": "Simon Willison",
+      "handle": "@simonw",
+      "time": "Sun 02:08",
+      "text": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datasette lets you analyze and your data in SQLite, and integrates with other plugins to support things like generating (and annotating) charts",
+      "why": "A practical template for adding an agent to a data tool: chat over SQLite that hands off to existing plugins.",
+      "likes": 52,
+      "reposts": 2,
+      "url": "https://x.com/simonw/status/2129367277577662902"
+    }
+  ],
+  "footer": "Compiled 6 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
