@@ -1,0 +1,112 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 60",
+  "date_long": "Monday, 7 December 2026",
+  "date_slug": "2026-12-07",
+  "lead": {
+    "kicker": "AI FOR MATHS · LEAN",
+    "headline": "An anonymous sender hands Bhatt and Kollár a 4.5-million-line Lean proof of resolution of singularities",
+    "summary": "Mathematicians Bhargav Bhatt and János Kollár say someone who wants to stay anonymous sent them Lean code proving resolution of singularities and semistable reduction in positive and mixed characteristic, a famously hard open problem in algebraic geometry. The code took several days to compile on their machine. They've posted all eight archives plus LLM-written PDF overviews, which they stress they haven't checked and don't vouch for, and claim no part of the maths themselves.",
+    "source": "IAS (Bhatt & Kollár)",
+    "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+  },
+  "number_of_day": {
+    "value": "27,939",
+    "label": "Research papers Google DeepMind has turned into Lean 4 formalizations, almost all by Gemini 4. About 4% carry 'refuted' flags, which DeepMind warns may be translation errors, not real mistakes.",
+    "source": "Google DeepMind (GitHub)",
+    "url": "https://github.com/google-deepmind/formal-papers"
+  },
+  "news": [
+    {
+      "tag": "SECURITY · POLICY",
+      "headline": "NSA weighs security clearances for AI labs' cryptography research",
+      "summary": "Reuters reports the NSA wants lab researchers doing sensitive crypto work to hold US clearances, wants to limit how far commercial models can probe for encryption weaknesses, and wants first look at AI code-breaking finds. Anthropic, Google and OpenAI have reportedly already paused that research at its request. Experts doubt it can be enforced.",
+      "source": "SiliconANGLE / Reuters",
+      "url": "https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/"
+    },
+    {
+      "tag": "AGENTS · APPLE",
+      "headline": "Apple has discussed an App Store for AI agents",
+      "summary": "Per Bloomberg's Mark Gurman, one idea is that installing an iPhone app would also install its agent, which Siri could then call on, much like iMessage extensions. Gurman calls it a 'legacy approach to software'. Nothing is announced.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    },
+    {
+      "tag": "CODING AGENTS · GITHUB",
+      "headline": "Copilot Fusion now tops Artificial Analysis's Coding Agent Index",
+      "summary": "GitHub's router, which picks between Anthropic and OpenAI models per task, scores 60 at its max setting in Copilot CLI, ahead of Gemini 4 Neon in Antigravity (59) and Claude Code with Fable 5.2 (58). It costs about $4.13 a task, roughly a third of Opus 5.5 in Claude Code.",
+      "source": "ToolSift / Artificial Analysis",
+      "url": "https://toolsift.ai/agent-news/2026-12-06/"
+    },
+    {
+      "tag": "NORDIC · DEFENCE AI",
+      "headline": "Peter Sarlin's NestAI opens an R&D centre in Lithuania",
+      "summary": "The Helsinki-founded defence AI company, from the founder of Silo AI, plans a 30-person Lithuanian team and a €10M investment target. It builds NestOS for battlefield operations, works with the Finnish Defence Forces, Saab, Patria and Bittium, and has grown past 300 engineers in 18 months.",
+      "source": "Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/06/nestai-defence-ai-research-centre-lithuania"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "DHH",
+      "handle": "@dhh",
+      "time": "Mon 06:34",
+      "text": "I've been so smitten with Neon that it's weaknesses nearly seem irrelevant, but it does have some. It's much worse at UI design than Fable. It's much slower than Sol at responding. And it doesn't know how to use worktrees without instruction. There's still room for improvement!",
+      "why": "A quick hands-on comparison of Gemini 4 Neon against Fable and Sol from someone who uses them every day.",
+      "likes": 950,
+      "reposts": 18,
+      "url": "https://x.com/dhh/status/2129796694053142655"
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "@amasad",
+      "time": "Mon 04:57",
+      "text": "Respect to the Anything team for what they built and thank you for entrusting us with your users.\n\nTo the Anything community: welcome to Replit! We’re excited to have you and look forward to helping you continue building 🚀",
+      "why": "The AI app builder Anything is shutting down, and its users are being pointed to Replit.",
+      "likes": 217,
+      "reposts": 14,
+      "url": "https://x.com/amasad/status/2129772254515143085"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "time": "Mon 04:49",
+      "text": "We will need to reconstruct the nature of science. Much of its institutional and intellectual structure was built around the strengths & limitations of human intelligence.\n\nWhat would we build if we were starting from scratch in a world with both human & artificial intelligence?",
+      "why": "A good question for a week of AI maths results, including today's lead.",
+      "likes": 255,
+      "reposts": 22,
+      "url": "https://x.com/emollick/status/2129770232898281959"
+    },
+    {
+      "name": "Hamel Husain",
+      "handle": "@HamelHusain",
+      "time": "Mon 03:21",
+      "text": "Many benchmarks are slop-coded.  For software, slop coding might be ok b/c you can produce a useful artifact \n\nI’m less sure about benchmarks.  The output of a benchmark is usually a score purporting to represent “the truth” and aggressively marketed to normies \n\nMany such cases",
+      "why": "An evals practitioner on why a sloppily built benchmark does more harm than sloppy app code.",
+      "likes": 53,
+      "reposts": 3,
+      "url": "https://x.com/HamelHusain/status/2129748061748613399"
+    }
+  ],
+  "quick_hit": {
+    "label": "From Oulu",
+    "text": "Oulu University's AI 'electronic frailty index' reads free-text patient notes, lab results and diagnoses to flag health decline early, and it updates itself at every visit.",
+    "source": "University of Oulu",
+    "url": "https://www.sttinfo.fi/tiedote/72563972/uusi-tekoalypohjainen-riskimittari-tunnistaa-terveydentilan-heikkenemisen-varhain?lang=fi&publisherId=57858920"
+  },
+  "writers_corner": {
+    "category": "History",
+    "writer": "Bret Devereaux",
+    "publication": "A Collection of Unmitigated Pedantry",
+    "date": "Fri 4 Dec",
+    "title": "Collections: The Fate of Classics",
+    "take": "Devereaux argues that Classics should earn its place by impact. Greece and Rome shaped the world most, for good and ill, so the field should widen into antiquity studies but keep its languages and its name.",
+    "quote": "Not because it is ‘our’ history – there are no ancients left and their history thus belongs to everyone",
+    "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
+    "read_note": "free · long read (~10,000 words)",
+    "feed_url": "https://acoup.blog/feed/"
+  },
+  "footer": "Compiled 7 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
