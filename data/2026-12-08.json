@@ -1,0 +1,118 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 61",
+  "date_long": "Tuesday, 8 December 2026",
+  "date_slug": "2026-12-08",
+  "lead": {
+    "kicker": "AGENTS · STANDARDS",
+    "headline": "OpenAI, Microsoft, Nvidia and Notion team up to make agent context portable, and Anthropic isn't in it",
+    "summary": "The new Interoperable Context working group wants files, instructions, skills, plugins and agent output to move between AI agents without manual conversion. It says it will adopt and extend existing standards such as MCP, AGENTS.md and Agent Plugins, and write new ones where none exist. Anthropic, which created MCP and Agent Skills, is notably absent; the group's letter invites the rest of the industry to join.",
+    "source": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
+  },
+  "number_of_day": {
+    "value": "839B",
+    "label": "Parameters in Reflection's Beam 2 base model (39B active), pretrained on 30.7T tokens. Reflection says it beats every other open-weight base model it tested on its held-out sets, and calls for an independent standard for perplexity measurements.",
+    "source": "Reflection",
+    "url": "https://reflection.ai/blog/pretraining-beam2"
+  },
+  "news": [
+    {
+      "tag": "SAFETY · OPENAI",
+      "headline": "OpenAI's chief scientist: 'We must establish a stopping point'",
+      "summary": "In a rare interview, Jakub Pachocki says labs can't slow down alone without handing the future to whoever doesn't, so limits need industry and international coordination. He proposes perplexity, OpenAI's internal next-token prediction measure, as a shared yardstick for comparing progress and enforcing any slowdown.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
+    },
+    {
+      "tag": "CODING AGENTS · GROK BUILD",
+      "headline": "Cursor's cloud agents go multiplayer in Slack, Teams, Linear, GitHub and Jira",
+      "summary": "Mention @Build in a thread and teammates can add context or steer a running agent instead of interrupting it. Agents on shared surfaces run under team-owned service accounts, so nobody's personal secrets attach to the VM, while each person's own auth, attribution and billing apply.",
+      "source": "Cursor changelog",
+      "url": "https://cursor.com/changelog/multiplayer-slack"
+    },
+    {
+      "tag": "SECURITY · AGENTS",
+      "headline": "Cognition launches Devin Red Teaming: agents that attack your live systems, then fix them",
+      "summary": "Agent swarms powered by models such as Claude Mythos and SWE-2.1 Cyber test your live and internal systems like an attacker, then trace findings back to your code and produce ready-to-merge fixes. Every organization gets one free full test through January 2027.",
+      "source": "Cognition",
+      "url": "https://devin.ai/blog/red-teaming"
+    },
+    {
+      "tag": "FINLAND · AGENTS",
+      "headline": "Meta's Muse agent is now available in Finland",
+      "summary": "Meta's task-doing AI agent, launched in the US in September, has reached the EU, Finland included, on Android, iOS and meta.ai for over-18s. It runs in its own cloud VM, can open a browser and fill in forms for you, and also works inside WhatsApp. Basic use is free.",
+      "source": "Mobiili.fi",
+      "url": "https://mobiili.fi/2026/12/07/metan-hehkutettu-muse-tekoalyagenttipalvelu-nyt-saatavilla-suomessakin/"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "OpenAI Developers",
+      "handle": "@OpenAIDevs",
+      "time": "Mon 22:27",
+      "text": "Your next PR can come with its own video walkthrough.\n\nSometimes it’s easier to just see what changed. With the new Capture plugin, Codex can record your app or project in action, edit the footage, and create demos ready to share with reviewers, teammates, or the world.",
+      "why": "A new Codex plugin that records and edits demo videos of your changes for code review.",
+      "likes": 4435,
+      "reposts": 251,
+      "url": "https://x.com/OpenAIDevs/status/2130036423755780118"
+    },
+    {
+      "name": "Gergely Orosz",
+      "handle": "@GergelyOrosz",
+      "time": "Tue 02:18",
+      "text": "What if the reason most \"software factory\" vendors are SO big on FDEs is because they're secretly putting software engineering best practices in-place at their customers (CI/CD, o11y, feature flagging... perhaps even formal methods 101)?\n\nWithout these, \"sw factories\" don't work",
+      "why": "A sharp theory: agent-driven 'software factories' only pay off on top of solid engineering basics, and forward-deployed engineers are quietly installing them.",
+      "likes": 548,
+      "reposts": 13,
+      "url": "https://x.com/GergelyOrosz/status/2130094538043641942"
+    },
+    {
+      "name": "Simon Willison",
+      "handle": "@simonw",
+      "time": "Mon 23:48",
+      "text": "Two new open weight text-to-speech models - I ran both of them on my Mac and had Claude knock up a UI that includes a live transcription mode, details here:",
+      "why": "Hands-on notes on Cohere's new open Transcribe 2 models running locally on a Mac.",
+      "likes": 442,
+      "reposts": 18,
+      "url": "https://x.com/simonw/status/2130056958887780487"
+    },
+    {
+      "name": "dax",
+      "handle": "@thdxr",
+      "time": "Tue 02:54",
+      "text": "this will be clearer in hindsight but all the arguments on how exactly you should be coding with ai are the new tabs vs spaces",
+      "why": "From the opencode builder, a useful reminder not to over-invest in workflow holy wars.",
+      "likes": 1006,
+      "reposts": 43,
+      "url": "https://x.com/thdxr/status/2130103701016904156"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "time": "Tue 03:09",
+      "text": "I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years.\n\nWith some help from Astra, here is a full gallery of 86 models, a useful way to see AI progress visually:",
+      "why": "One prompt across 86 models over the years: a nice way to see the progress for yourself.",
+      "likes": 95,
+      "reposts": 6,
+      "url": "https://x.com/emollick/status/2130107378624504318"
+    }
+  ],
+  "inspiration": {
+    "title": "Tightrope Walker",
+    "creator": "Paul Klee",
+    "year": "1923",
+    "caption": "A tiny spotlit figure on a pink field of winding stairs and paths. Klee often drew tightrope walkers as a picture of the balance art takes.",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1961.154/1961.154_web.jpg",
+    "width": 557,
+    "height": 893,
+    "image_alt": "Colour lithograph of a small line-drawn tightrope walker above an abstract maze of stairs and paths on a pink background",
+    "credit": "The Cleveland Museum of Art",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://clevelandart.org/art/1961.154"
+  },
+  "footer": "Compiled 8 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
