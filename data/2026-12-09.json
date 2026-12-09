@@ -1,0 +1,122 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 62",
+  "date_long": "Wednesday, 9 December 2026",
+  "date_slug": "2026-12-09",
+  "lead": {
+    "kicker": "SAFETY · CRYPTOGRAPHY",
+    "headline": "Anthropic bans using Claude to find new ways to break encryption",
+    "summary": "From 8 December, Claude's Usage Policy prohibits developing novel or improved methods to break widely used cryptography, or solving the maths problems its security rests on: attacks on today's standard algorithms, their post-quantum replacements and secure protocol design. The safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2 and apply to everyone, Cyber Verification Program members included. Adding encryption to an app or fixing outdated cipher suites and weak random seeds stays allowed, but Anthropic admits some number theory and new-crypto design work may get blocked by mistake.",
+    "source": "Claude by Anthropic",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+  },
+  "number_of_day": {
+    "value": "<0.006%",
+    "label": "Share of Claude Opus sessions Anthropic expects its new cryptanalysis safeguards to affect. Flagged requests will soon show under their own \"cryptanalysis\" category, and false positives can be reported with /feedback in Claude Code.",
+    "source": "Claude by Anthropic",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+  },
+  "news": [
+    {
+      "tag": "IMAGES · GOOGLE",
+      "headline": "Nano Banana 3: tap any object to edit it, or split a flat image into layers",
+      "summary": "Google's new image model isolates objects from a tap, doodle or prompt and edits them while the rest of the scene stays put. It can split an image into background, object and text layers, recolour by hex code, restyle text by font name, make transparent backgrounds and, in the API and Flow, output SVGs with live editable text. It's rolling out in Gemini, Search, Flow, AI Studio and the Gemini API.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "tag": "SECURITY · CODEX",
+      "headline": "OpenAI used Codex to map NemesIIS, a .NET flaw hitting Exchange and SharePoint",
+      "summary": "Searchlight Cyber found the bug with Codex and OpenAI's Daybreak models. OpenAI then had Codex analyse both products' binaries: on the Exchange server it tested, attackers could run code without signing in, while SharePoint needed an account that can edit content. It also used Codex to design temporary protections while Microsoft built the patch.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/vulnerability-response-with-ai"
+    },
+    {
+      "tag": "AGENTS · OPENAI",
+      "headline": "ChatGPT Dots get their own email addresses",
+      "summary": "Dotmail gives each Dot one fixed dotmail.com address: email it a task, forward a thread or CC it, without connecting your inbox. Only mail from your ChatGPT account's address can give it instructions, but it may reply to everyone in To and Cc, sometimes without asking again. Rolling out to Pro and Business, with Plus coming soon.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/"
+    },
+    {
+      "tag": "FINLAND · QUANTUM",
+      "headline": "IQM raises €82.5M in its first Helsinki share offering, €55M of it from Ilmarinen",
+      "summary": "The Espoo quantum maker placed 10.5 million shares (about 5.5% of the company) to fund R&D, production in Espoo and sales. IQM says it has sold 32 on-premises quantum computers in 12 countries, is shipping 150-qubit systems and aims for its first error-correction demonstrators in 2027.",
+      "source": "Tech.eu",
+      "url": "https://tech.eu/2026/12/08/iqm-builds-on-nasdaq-debut-with-eur825m-capital-raise/"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "dax",
+      "handle": "@thdxr",
+      "time": "Wed 00:46",
+      "text": "someone replied to a github issue trying to sound like a real person with a command that hijacks your computer\n\nit's way more likely a human would fall for this than an agent (all models i tried immediately flagged it)",
+      "why": "A real prompt-injection-style attack on GitHub issues, and a reminder that humans may now be the weaker link.",
+      "likes": 859,
+      "reposts": 20,
+      "url": "https://x.com/thdxr/status/2130433855987347533"
+    },
+    {
+      "name": "Gergely Orosz",
+      "handle": "@GergelyOrosz",
+      "time": "Wed 01:37",
+      "text": "I was surprised to read Dario so openly explaining how he and Anthropic are drafting AI regulation bills.\n\nThis is exactly what regulatory capture is. Except it’s rarely admitted in public.\n\n“I was there and personally driving it (…) trying to get the strongest possible bill”",
+      "why": "A pointed counterweight to today's lead: who should write the rules for AI labs?",
+      "likes": 631,
+      "reposts": 72,
+      "url": "https://x.com/GergelyOrosz/status/2130446724221305334"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "time": "Wed 07:54",
+      "text": "My Muse Charm worked with multiple support agents at Meta and made a series of calls to Verizon  in order to fix itself, and in the end, neither Verizon nor Meta could help so it returned itself to Meta and ordered a new Charm for me\n\nVery \"Supertoys Last All Summer Long\" tragic.",
+      "why": "An agent that handled its own support calls, return and replacement order: a glimpse of everyday agent life.",
+      "likes": 1,
+      "reposts": 0,
+      "url": "https://x.com/emollick/status/2130541491747746035"
+    },
+    {
+      "name": "levelsio",
+      "handle": "@levelsio",
+      "time": "Wed 07:32",
+      "text": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana 3 doesn't have that noise, it's clear\n\nThe only thing I still see that's AI is slightly rubbery plastic skin",
+      "why": "A first-day verdict on Nano Banana 3 from someone who has sold AI portraits since 2022.",
+      "likes": 32,
+      "reposts": 0,
+      "url": "https://x.com/levelsio/status/2130535941236515160"
+    },
+    {
+      "name": "Simon Willison",
+      "handle": "@simonw",
+      "time": "Wed 04:14",
+      "text": "Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting and updating data",
+      "why": "A short practical walkthrough of Datasette's JSON write API and scoped tokens.",
+      "likes": 33,
+      "reposts": 1,
+      "url": "https://x.com/simonw/status/2130486239854047346"
+    }
+  ],
+  "quick_hit": {
+    "label": "Benchmarks",
+    "text": "Kaggle and Google DeepMind open a $5M fund for new frontier AI benchmarks across 2026–2027, with free inference and compute, and auto-updated leaderboards. Applications are open to researchers, practitioners and companies.",
+    "source": "Kaggle",
+    "url": "https://www.kaggle.com/blog/5m-kaggle-benchmark-fund/"
+  },
+  "writers_corner": {
+    "category": "Tech",
+    "writer": "Gergely Orosz",
+    "publication": "The Pragmatic Engineer",
+    "date": "Tue 8 Dec",
+    "title": "What’s a “software factory” anyway?",
+    "take": "2026's buzzword has a 1968 pedigree: Gergely traces software factories from Hitachi to today's agent pipelines and asks whether good engineering, not 'factories', is what actually works.",
+    "quote": "The idea of building a “reliable machine” to produce software in predictable, cost-effective ways has been tried many times.",
+    "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+    "read_note": "paid post, long free intro",
+    "feed_url": "https://newsletter.pragmaticengineer.com/feed"
+  },
+  "footer": "Compiled 9 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
