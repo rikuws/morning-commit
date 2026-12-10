@@ -1,0 +1,124 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 63",
+  "date_long": "Thursday, 10 December 2026",
+  "date_slug": "2026-12-10",
+  "lead": {
+    "kicker": "CODING AGENTS · GOOGLE",
+    "headline": "Your Google AI Ultra plan now works inside OpenCode, Amp, Pi and other third-party coding agents",
+    "summary": "In a pilot running until 9 January 2027, Ultra subscribers get a separate monthly allowance to use Gemini 4 models in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi, without touching their Antigravity or Gemini app limits. You pick 'Google AI Ultra plan' in the agent's provider settings and approve it in the browser; apps get inference-only access, not Gmail, Drive or API keys. Four models are on offer: Gemini 4 Neon, Carbon and Hydrogen, plus 3.5 Flash-Lite. Run out and you can switch to a Gemini API key. Google still calls Antigravity the main home for heavy daily coding.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  },
+  "number_of_day": {
+    "value": "$19",
+    "label": "Average model cost per repository when Cloudflare blind-tested its new open-source security-audit skill on 10 real, already-fixed bugs. One run found seven, got the critical part of an eighth, and missed two in third-party library code.",
+    "source": "Cloudflare",
+    "url": "https://blog.cloudflare.com/new-security-audit-skill/"
+  },
+  "news": [
+    {
+      "tag": "AGENTS · GOOGLE",
+      "headline": "Gemini agent for business goes global, and admins can plug in Claude",
+      "summary": "Sundar Pichai announced the worldwide rollout of Google's work agent on web and mobile. It sits inside Workspace, connects to data in other clouds, and adds 'minis', customisable coworker agents for repeatable team tasks that need no code. Admins can add Anthropic and OpenAI models alongside Gemini. Google also says its engineers saw 35%+ more code submissions and 30% fewer rollbacks over four weeks with a Gemini 4 model in Antigravity.",
+      "source": "Google",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+    },
+    {
+      "tag": "SECURITY · OPEN SOURCE",
+      "headline": "Cloudflare open-sources a rebuilt security-audit skill that runs on any frontier model",
+      "summary": "The first version became the most-starred security skill on GitHub (80,000+ stars). The new one is 'a harness pretending to be a skill' and doesn't need a special cyber model. Cloudflare says a full audit of a typical service costs about $15–100 in model spend, and argues that agents writing code fast are quietly breaking the assumptions behind 'not worth fixing yet' bugs.",
+      "source": "Cloudflare",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/"
+    },
+    {
+      "tag": "DEV TOOLS · JETBRAINS",
+      "headline": "JetBrains opens early access to Kite, a Slack agent that turns threads into pull requests",
+      "summary": "Kite learns from your repos, channels and tickets, works on its own cloud computer with Junie, Claude Code or Codex as the harness, opens PRs and handles review feedback. It can also act on monitoring signals and own recurring jobs like a morning digest. JetBrains says it's in 500+ of its Slack channels and writes 1 in 5 merged PRs in its own repo end to end.",
+      "source": "JetBrains",
+      "url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/"
+    },
+    {
+      "tag": "FINLAND · DATA CENTRES",
+      "headline": "EdgeConneX enters Finland with a €3bn data-centre campus in Vaasa",
+      "summary": "The US operator announced a phased campus in the GigaVaasa area for cloud, high-performance computing and AI workloads, after earlier builds in Norway and Sweden. The site is industrial-zoned with dark fibre access, and Vaasa's mayor says the city's energy cluster makes it a fit for AI infrastructure.",
+      "source": "EdgeConneX",
+      "url": "https://www.edgeconnex.com/news/press-releases/edgeconnex-enters-finland-with-e3-billion-investment-in-vaasa-data-center-campus/"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "dax",
+      "handle": "@thdxr",
+      "time": "Thu 04:35",
+      "text": "with the google ultra stuff, i’m going to try and lay out a balanced explanation of model labs and their subscription products being used in third party products\n…\njust eliminating general LLM usage vs agents gets you 5x throughput on your GPUs. and then there are hundreds of things you can do to push it further\n…\nif you are truly certain that you need bespoke behavior you have to accept you are a pro user that is better suited to api billing which can tolerate your needs",
+      "why": "The OpenCode builder on why labs guard their subscriptions, written the night today's lead landed.",
+      "likes": 530,
+      "reposts": 11,
+      "url": "https://x.com/thdxr/status/2130853877905870911"
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "@rauchg",
+      "time": "Thu 03:59",
+      "text": "Apple has joined Google Chrome in deprecating ECDSA P-256 keys for certificate authorities (CAs) on a very short timeline: Mar 15, 2027.\n\nAfter that date, Apple devices trying to visit affected websites (or connect from iOS/macOS apps) will hit a security error and refuse to connect, just like Chrome.",
+      "why": "A concrete deadline worth checking against your own certificates before March.",
+      "likes": 334,
+      "reposts": 19,
+      "url": "https://x.com/rauchg/status/2130844732251324793"
+    },
+    {
+      "name": "Hamel Husain",
+      "handle": "@HamelHusain",
+      "time": "Thu 02:27",
+      "text": "You shouldn't overindex on \"tools\" for product evals.\n\nFocus on the process (e.g. data analysis), NOT tools.  Evals is not a tools problem!\n…\nOne piece of infrastructure that is helpful is a database to store and analyze your traces, other than that be skeptical of tools, and only incrementally add them when absolutely necessary.",
+      "why": "Short, practical evals advice: store traces, analyse them, add tooling only when it hurts.",
+      "likes": 205,
+      "reposts": 12,
+      "url": "https://x.com/HamelHusain/status/2130821580955750771"
+    },
+    {
+      "name": "Simon Willison",
+      "handle": "@simonw",
+      "time": "Thu 03:05",
+      "text": "Qwen 3.5 4B and Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom JS dashboards\n\nVideo also introduces the new datasette-llama-server plugin for running local modals",
+      "why": "Small local models doing real SQL agent work, with a plugin to try it yourself.",
+      "likes": 94,
+      "reposts": 9,
+      "url": "https://x.com/simonw/status/2130831125681693005"
+    },
+    {
+      "name": "Mitchell Hashimoto",
+      "handle": "@mitchellh",
+      "time": "Thu 01:08",
+      "text": "The next version of libghostty-vt gets support for the win32 input encoding spec (mode 9001). To validate, I wrote up a harness that utilized a Win VM to send every possible key combo and recorded the results across terminals.\n…\nOn behavior, libghostty matches Windows conhost 100%. For everyone else, I've opened a number of issues, since I'm interested in the entire ecosystem improving, not just Ghostty",
+      "why": "A nice example of testing exhaustively, then fixing the ecosystem, not just your own project.",
+      "likes": 213,
+      "reposts": 6,
+      "url": "https://x.com/mitchellh/status/2130801903730827466"
+    }
+  ],
+  "quick_hit": {
+    "label": "Claude",
+    "text": "Claude's new Explore page (beta) lets Team and Enterprise users find artifacts coworkers have shared, like dashboards and calculators, and make their own copy. It's on by default for Team, off until an owner enables it on Enterprise, and the public gallery isn't available in the EU or UK.",
+    "source": "Claude by Anthropic",
+    "url": "https://claude.com/changelog/explore-is-now-in-beta"
+  },
+  "inspiration": {
+    "title": "Classical Turkish Carpet with the Lotto Pattern",
+    "creator": "Unknown weaver, Ushak (Ottoman Turkey)",
+    "year": "1600–1650",
+    "caption": "A yellow leaf lattice on red, framed by cartouches on dark blue: a repeat pattern traceable to Central Asian sources, woven for export.",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2015.61/2015.61_web.jpg",
+    "width": 565,
+    "height": 900,
+    "image_alt": "Red wool carpet with a repeating yellow vegetal lattice and a dark blue border of cartouches",
+    "credit": "The Cleveland Museum of Art",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://clevelandart.org/art/2015.61"
+  },
+  "footer": "Compiled 10 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
