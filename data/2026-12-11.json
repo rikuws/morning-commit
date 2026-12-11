@@ -1,0 +1,104 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 64",
+  "date_long": "Friday, 11 December 2026",
+  "date_slug": "2026-12-11",
+  "lead": {
+    "kicker": "AGENTS · ANTHROPIC",
+    "headline": "Claude Duet leaves research preview: a proactive work agent for every paid plan, except in Europe",
+    "summary": "Duet checks connected tools like email and calendar through the day and picks up tasks without being asked, from proposing a meeting time to building a deck or prototyping a site update from a meeting transcript. As of 10 December there's no waitlist on Pro, Max, Ultra and Team, on iOS, Android, Mac and the web. Anthropic says the new version finishes more of the work, interrupts less and shows more of what it's doing. It asks before important actions like sending email or buying things, but not always, for example on scheduled tasks. The catch for Tampere: it isn't available yet in the EEA, the UK or Switzerland, and Anthropic gives no date.",
+    "source": "Claude by Anthropic",
+    "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+  },
+  "number_of_day": {
+    "value": "$7B",
+    "label": "Exa's valuation after a $500M Series D led by Menlo Ventures. The search engine built for AI agents says over a million developers and 8,000 companies build on it, Cursor and Cognition among them, and it's now indexing flights, finance documents and transit schedules too.",
+    "source": "Exa",
+    "url": "https://exa.ai/blog/announcing-series-d"
+  },
+  "news": [
+    {
+      "tag": "CODING AGENTS · PRIVACY",
+      "headline": "Proton open-sources Lumo Code, a terminal coding agent hosted in Switzerland and the EU",
+      "summary": "It reads, edits, runs commands and tests, with a read-only Plan mode, built-in diff review (Ctrl+R) and a signed activity log you can check with `lumo verify`. It reads AGENTS.md or CLAUDE.md, defaults to Lumo 2.0 Max but can use Anthropic, OpenAI or local models via Ollama and LM Studio. Proton pitches it squarely against US agents like Claude Code and Codex. There's also an OpenAI-compatible Lumo API.",
+      "source": "Proton",
+      "url": "https://proton.me/blog/lumo-code-api"
+    },
+    {
+      "tag": "TAMPERE · DEEP TECH",
+      "headline": "Tampere's Havuja raises €3M to make photonics testing cheap enough for AI hardware",
+      "summary": "Maki.vc and Cloudberry VC led the seed round. Havuja's Runko platform tests and calibrates optical components from wafer to module, aiming for 50x the throughput of current tools and under $1 per die, against up to $20 today. Founded in 2025, it has passed €1M in revenue this year and a major US OEM has picked it for a multi-year programme.",
+      "source": "Havuja",
+      "url": "https://havuja.com/news/havuja-solutions-raises-e3-million-to-break-the-testing-bottleneck-in-photonics-for-ai/"
+    },
+    {
+      "tag": "ENGINEERING · OPENAI",
+      "headline": "Mazda let OpenAI's Astra drive real CAD and crash simulations, with mixed lessons",
+      "summary": "Working in Siemens NX and HyperMesh through Codex skills, Astra iterated a crash can that absorbed nearly twice the energy of the starting shape while weighing less. A reshaped front panel looked 12.8% better locally but made total drag worse, a reminder that engineers still check the whole car. Four teams of four agents later found a CX-5 variant with an estimated 9.3% less drag, in simulation only.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "Mitchell Hashimoto",
+      "handle": "@mitchellh",
+      "time": "Fri 00:30",
+      "text": "We want to make sure you can adopt Rex at work.\n\nWe've published two important pages. First, a page detailing answers to the questions your IT, Security, or Procurement departments will have. Second, a page detailing Rex plus Post-Quantum Cryptography (PQC).\n…\nIf there are any gaps, please feel free to let me know and we can work on addressing them.",
+      "why": "A small team doing the boring enterprise homework up front, PQC included, so devs can actually get a tool approved.",
+      "likes": 1010,
+      "reposts": 51,
+      "url": "https://x.com/mitchellh/status/2131154603278524585"
+    },
+    {
+      "name": "dax",
+      "handle": "@thdxr",
+      "time": "Fri 02:17",
+      "text": "bgrep - faster drop in replacement for ripgrep written in blood",
+      "why": "A claimed faster ripgrep drop-in from the OpenCode crowd. Worth a benchmark on your own repos.",
+      "likes": 603,
+      "reposts": 6,
+      "url": "https://x.com/thdxr/status/2131181559235682380"
+    },
+    {
+      "name": "Simon Willison",
+      "handle": "@simonw",
+      "time": "Fri 01:49",
+      "text": "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a video demo showing the CLI commands for recording and then executing migrations against SQLite",
+      "why": "Handy if you keep small SQLite tools around: migrations straight from the CLI.",
+      "likes": 43,
+      "reposts": 2,
+      "url": "https://x.com/simonw/status/2131174526633599465"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "time": "Thu 22:58",
+      "text": "Yowza. Nano banana 3 in a single shot: \"a stunning poster for hamlet, made completely out of the text in act 3 scene 1\" at 4000x6000 resolution.\n\nIts all there there, from opening stage directions to the conclusion of the scene, with the famous monologue in the forehead.",
+      "why": "Typography as image: a design test that image models used to fail badly.",
+      "likes": 1248,
+      "reposts": 78,
+      "url": "https://x.com/emollick/status/2131131371724959961"
+    }
+  ],
+  "quick_hit": {
+    "label": "Copilot · EU",
+    "text": "Microsoft says eligible EU and EFTA organisations can now use Claude Opus 5.5 and Sonnet 5.5 inside Microsoft Copilot with processing kept within the EU Data Boundary, set from the Microsoft 365 admin centre.",
+    "source": "The Independent AI",
+    "url": "https://theindependentai.com/news/2026-12-10"
+  },
+  "writers_corner": {
+    "category": "Philosophy",
+    "writer": "Adam Mastroianni",
+    "publication": "Experimental History",
+    "date": "Tue 8 Dec",
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "take": "Mastroianni argues life's deep lessons are obvious ones we keep learning and forgetting, and that stories may be the tool we built to keep finding them again.",
+    "quote": "By the time you’re 35, I reckon, there are few lessons left to learn, but there are many lessons left to believe.",
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "feed_url": "https://www.experimental-history.com/feed"
+  },
+  "footer": "Compiled 11 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
