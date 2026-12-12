@@ -1,0 +1,110 @@
+{
+ "paper_name": "The Morning Commit",
+ "tagline": "AI · dev tools · tech — a two-minute read",
+ "edition": "Tampere edition",
+ "issue_no": "No. 65",
+ "date_long": "Saturday, 12 December 2026",
+ "date_slug": "2026-12-12",
+ "lead": {
+  "kicker": "MODELS · OPENAI",
+  "headline": "GPT-6.3 Astra lands in ChatGPT, Codex and the API, and can now work on one task for a day",
+  "summary": "OpenAI's new flagship is rolling out to Plus, Pro, Business, Edu and Enterprise, and in the API as gpt-6.3-astra at unchanged prices ($8 in / $40 out per million tokens). On Terminal-Bench 4.1 it scores 67.3%, ahead of Claude Fable 5.2 and Gemini 4 Neon, at about a tenth of Fable's cost per task. It's the first Astra that takes in audio and video directly instead of via transcripts and frames. The headline feature for coders is persistent mode in Codex and the Responses API: Astra can keep working on a single request for hours, sometimes more than a day. ChatGPT usage limits go up 3x versus GPT-6.2 Astra.",
+  "source": "OpenAI",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+ },
+ "number_of_day": {
+  "value": "78.5%",
+  "label": "GPT-6.3 Astra's score on a set of hard maths research problems that were open when first posed, given up to 24 hours each in persistent mode. At max effort without the extra time it got 67.3%.",
+  "source": "OpenAI",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+ },
+ "news": [
+  {
+   "tag": "SAFETY · ANTHROPIC",
+   "headline": "Anthropic raises its automated-AI-research risk to 'uncertain' because of its internal Model 7",
+   "summary": "In an update to its August Risk Report, Anthropic says misalignment risk is still 'low' but has gone up, and it can no longer confidently call the risk from AI automating AI R&D low. Models haven't built successors from scratch, but some have produced improvements good enough to ship to production on their own. It has delayed pretraining its next frontier model until January and is trying a 14-day wait before using new models for capabilities research.",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "tag": "POLICY · CALIFORNIA",
+   "headline": "Newsom orders California agencies to prepare an AI emergency shut-off and caps on self-improving AI",
+   "summary": "The executive order tells state agencies to get ready for pending laws: define metrics AI developers should disclose about recursive self-improvement, draw up risk-containment guidelines including an emergency shut-off for rogue AI, and retire outdated encryption for methods robust to AI- and quantum-enabled attacks.",
+   "source": "Governor of California",
+   "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+  },
+  {
+   "tag": "FINLAND · GOVTECH",
+   "headline": "Vero picks Tieto Tech Consulting as one of three AI development partners",
+   "summary": "The Finnish Tax Administration's framework covers designing and building systems with AI, generative AI and machine learning, plus experiments with emerging tech. The emphasis is on production readiness, security, traceability and auditability, and the work will mainly run on Microsoft Azure using Microsoft Foundry.",
+   "source": "Tieto",
+   "url": "https://news.cision.com/tieto/r/tieto-tech-consulting-selected-as-an-ai-development-partner-for-the-finnish-tax-administration,c4435506"
+  },
+  {
+   "tag": "SPEECH · GOOGLE",
+   "headline": "Google ships Gemini Transcribe 1 and Transcribe Live 1 speech-to-text models",
+   "summary": "Live 1 streams in 88 languages for voice agents and noisy 8 kHz phone calls; Transcribe 1 handles recordings up to eight hours with word-level timestamps and speaker separation. Both accept up to 1,000 custom terms and are available in Google AI Studio, rolling into the Gemini app and YouTube.",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  }
+ ],
+ "x_posts": [
+  {
+   "name": "Ethan Mollick",
+   "handle": "@emollick",
+   "time": "Sat 04:36",
+   "text": "So the Overhang between what the current models can do as of today and how long it will be until that full capability is actually exploited in the economy has to be over a decade right now.\n\nThat is, even if AI development stopped today, we would have years of massive change.",
+   "why": "A useful frame for the Astra news: the bottleneck is now adoption, not capability.",
+   "likes": 586,
+   "reposts": 36,
+   "url": "https://x.com/emollick/status/2131578937717539270"
+  },
+  {
+   "name": "Gergely Orosz",
+   "handle": "@GergelyOrosz",
+   "time": "Sat 01:51",
+   "text": "Not that anyone on X noticed, but IBM’s flagship Claude Code competitor called IBM Bob had a full-on outage for 3 days (5 Dec to 8 Dec)\n\nZero updates from IBM\n\nJust like now\n\nSo this is business as usual for the “new” IBM 😱",
+   "why": "A reminder that picking an enterprise coding agent is also picking a vendor's ops and comms culture.",
+   "likes": 1012,
+   "reposts": 36,
+   "url": "https://x.com/GergelyOrosz/status/2131537506256687337"
+  },
+  {
+   "name": "Amjad Masad",
+   "handle": "@amasad",
+   "time": "Sat 01:41",
+   "text": "I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through!",
+   "why": "An early hands-on data point for GPT-6.3 Astra on a real, stuck ML project rather than a benchmark.",
+   "likes": 273,
+   "reposts": 8,
+   "url": "https://x.com/amasad/status/2131534965041205721"
+  },
+  {
+   "name": "Guillermo Rauch",
+   "handle": "@rauchg",
+   "time": "Sat 03:23",
+   "text": "Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia & Dalian University.\n\n\n\nAbsolutely incredible open research contribution by @AnkaHeChen. Not only did she \"solve\" (get it?!) cloth physics, it runs beautifully in the browser.",
+   "why": "Open cloth-physics research from NVIDIA and Dalian University, running in the browser as a store demo.",
+   "likes": 351,
+   "reposts": 18,
+   "url": "https://x.com/rauchg/status/2131560563985756662"
+  },
+  {
+   "name": "dax",
+   "handle": "@thdxr",
+   "time": "Sat 06:59",
+   "text": "people who are pro open-weight models have no issue with closed ones existing\n\nthe discrimination only goes in the other direction\n\nmaybe we shouldn't be ok with closed models",
+   "why": "The OpenCode builder's sharp take on the open- vs closed-weight debate, the same week labs talk about holding weights back.",
+   "likes": 705,
+   "reposts": 56,
+   "url": "https://x.com/thdxr/status/2131614816716410978"
+  }
+ ],
+ "quick_hit": {
+  "label": "Nordics · Compute",
+  "text": "Telia, Nokia and three other tech companies have formed AI Gigafactory Northern to bid for an EU AI gigafactory, a network of sites across Finland, Estonia, Latvia and Sweden under European control. KTH is joining.",
+  "source": "KTH",
+  "url": "https://www.kth.se/en/om/nyheter/centrala-nyheter/kth-deltar-i-eu-satsning-pa-ai-gigafabriker-1.1513701"
+ },
+ "footer": "Compiled 12 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
