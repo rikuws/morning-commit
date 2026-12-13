@@ -1,0 +1,110 @@
+{
+ "paper_name": "The Morning Commit",
+ "tagline": "AI · dev tools · tech — a two-minute read",
+ "edition": "Tampere edition",
+ "issue_no": "No. 66",
+ "date_long": "Sunday, 13 December 2026",
+ "date_slug": "2026-12-13",
+ "lead": {
+  "kicker": "RESEARCH · OPENAI",
+  "headline": "OpenAI posts AI-written proofs of the Riemann hypothesis and the abc conjecture, and the Lean checks pass",
+  "summary": "On 12 December OpenAI added twelve new manuscripts to its public maths repo: a proof of the extended Riemann hypothesis for Dedekind zeta functions (the rational case gives the classic Riemann hypothesis), an explicit bound for the abc conjecture, Schanuel's conjecture, Mumford–Tate for abelian varieties and more. They grow out of its November work on the geometry of tensors. An independent run at MIT replayed the Lean proof of the ERH family in a sandbox and every check passed, but the page stresses that it checks OpenAI's own formal statements, not whether they say what the papers claim. OpenAI also notes that Levent Alpöge said on 7 December he'd used Claude on some of the same problems.",
+  "source": "OpenAI (GitHub)",
+  "url": "https://github.com/openai/math/blob/main/history.md"
+ },
+ "number_of_day": {
+  "value": "199,784",
+  "label": "Lines of Lean (1,081 modules, on top of Mathlib) in OpenAI's extended Riemann hypothesis proof, all of it accepted by two independent kernel replays.",
+  "source": "MIT — ERH verification status",
+  "url": "https://math.mit.edu/~drew/erh/"
+ },
+ "news": [
+  {
+   "tag": "SECURITY · OPENAI",
+   "headline": "OpenAI rates GPT-6.3 Astra 'critical' for cyber capability and tightens the defaults",
+   "summary": "Per its own Preparedness Framework, Astra got code running in Chrome's renderer on 90% of first tries (GPT-6.2 Astra: 60%). Unless you're in the Daybreak trusted-access programme, it won't do large-scale agentic vulnerability research or chained exploits, and monitoring now covers Codex, ChatGPT and the Responses API. AI Suomi also points to Traficom's new report: attackers' agents already exploit known flaws in minutes.",
+   "source": "AI Suomi",
+   "url": "https://aisuomi.fi/tekoaly/openai-n-malli-ylitti-oman-vaararajansa-nyt-rajoja-kiristetaan"
+  },
+  {
+   "tag": "BUSINESS · OPENAI",
+   "headline": "WSJ: OpenAI missed most of its November revenue targets",
+   "summary": "Enterprise sales reportedly came in 42% under target; corporate revenue grew 1% month on month and consumer 6%. Spending from GitHub, Jane Street and OpenRouter reportedly fell sharply. Price cuts and a weak GPT-6.2 launch get the blame, and 6.3 Astra is meant to turn it around.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+  },
+  {
+   "tag": "SECURITY · RESEARCH",
+   "headline": "Tetris and NetHack traps slowed AI attack agents down",
+   "summary": "Tracebit planted Tetris, Pong, Frogger and NetHack lures in a vulnerable AWS setup. Qwen 3.8 Max spent 104 of its 120 minutes on NetHack and forgot its task. Overall the games cut objectives reached by 21% and more than doubled the time needed, though the stronger models mostly walked past them.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+  },
+  {
+   "tag": "AGENTS · PERPLEXITY",
+   "headline": "GPT-6.3 Astra lands in Perplexity and Computer",
+   "summary": "Perplexity says Astra scores 84.6% on its WANDR deep-research benchmark at $3.13 a task, 6.7 points up on GPT-6.2 Astra at under half the cost (Perplexity's own figures). It's for Max and Enterprise Max subscribers only.",
+   "source": "Sulat",
+   "url": "https://news.sulat.com/2026/12/13/perplexity-gpt-6-3-astra/"
+  }
+ ],
+ "x_posts": [
+  {
+   "name": "Mitchell Hashimoto",
+   "handle": "@mitchellh",
+   "time": "Sun 00:01",
+   "text": "Neovim was the first major existing project to look into libghostty seriously, many months before any tagged release. They brought up dozens of issues with the Ghostty project that blocked their adoption. \n\nWe worked together to resolve those and made libghostty better for everyone. A really great example of positive engagement. Thanks Neovim.",
+   "why": "Neovim's built-in terminal now runs on libghostty, and this is a good story about how open-source projects should work together.",
+   "likes": 1742,
+   "reposts": 38,
+   "url": "https://x.com/mitchellh/status/2131872026248048926"
+  },
+  {
+   "name": "Simon Willison",
+   "handle": "@simonw",
+   "time": "Sun 00:56",
+   "text": "It seems notable to me that Astra 6.2 came out on November 17th and Astra 6.3 on December 11th - that's three and a half weeks between releases\n\n6.3 feels like a HUGE upgrade on 6.2 - any credible commentary out there on how OpenAI may have pulled that off in less than a month?",
+   "why": "A careful tester calls 6.3 a huge jump and asks how OpenAI shipped it in under a month.",
+   "likes": 1192,
+   "reposts": 21,
+   "url": "https://x.com/simonw/status/2131886021113713028"
+  },
+  {
+   "name": "Ethan Mollick",
+   "handle": "@emollick",
+   "time": "Sat 21:45",
+   "text": "Here is how big the gap in 3D is between GPT-6 and GPT-6.3, just a few months later.\n\nI gave GPT-6.3 the same assignment as in the quote tweet, to reconstruct the never-built 1784 Cenotaph for Sir Isaac Newton from the same drawings, just using Blender.\n\nA very large improvement.",
+   "why": "Design meets history: Boullée's never-built Newton Cenotaph as a repeatable 3D benchmark.",
+   "likes": 404,
+   "reposts": 34,
+   "url": "https://x.com/emollick/status/2131837838727467199"
+  },
+  {
+   "name": "Gergely Orosz",
+   "handle": "@GergelyOrosz",
+   "time": "Sat 23:09",
+   "text": "Played around with Astra 6.3 to re-create a kind of game I used to enjoy playing as a kid (King's Bounty, the early 90s game). … After 20 minutes it's a basic and (for me) enjoyable game, tho I don't aspire to release it, but I'm already having fun.\n\nNever thought creating a game would become THIS easy",
+   "why": "A hands-on report from a weekend side project: 20 minutes to a playable game.",
+   "likes": 246,
+   "reposts": 3,
+   "url": "https://x.com/GergelyOrosz/status/2131858958533181566"
+  },
+  {
+   "name": "Ethan Mollick",
+   "handle": "@emollick",
+   "time": "Sat 21:21",
+   "text": "Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it & the workers discovering valuable ways to use it.",
+   "why": "A history lens on the revenue story: who actually captures the value AI creates?",
+   "likes": 201,
+   "reposts": 10,
+   "url": "https://x.com/emollick/status/2131831937904071090"
+  }
+ ],
+ "quick_hit": {
+  "label": "Indie tool",
+  "text": "sleepytoken is a new open-source CLI that spends your leftover Claude, Codex, Gemini or Cursor allowance overnight. It mines your notes and agent sessions for ideas you never started, has your agents build them, and leaves you a morning report. Its README says it only costs nothing extra if paid overage is off.",
+  "source": "GitHub",
+  "url": "https://github.com/erkamyaman/sleepytoken"
+ },
+ "footer": "Compiled 13 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
