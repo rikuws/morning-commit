@@ -1,0 +1,106 @@
+{
+ "paper_name": "The Morning Commit",
+ "tagline": "AI · dev tools · tech — a two-minute read",
+ "edition": "Tampere edition",
+ "issue_no": "No. 67",
+ "date_long": "Monday, 14 December 2026",
+ "date_slug": "2026-12-14",
+ "lead": {
+  "kicker": "POLICY · G20",
+  "headline": "Altman, Amodei and Pichai meet world leaders in Miami, who want AI to be 'a solution, not an accelerant' to hacking",
+  "summary": "On Sunday, as leaders landed for the G20 summit, the heads of Australia, Canada, Germany and Mexico met OpenAI's Sam Altman, Anthropic's Dario Amodei and Google's Sundar Pichai and asked them to help governments resist cyber-attacks supercharged by frontier models. Australia has had at least 20 attacks on major businesses and a government department in the past week. Albanese: \"Humans must remain in control of artificial intelligence.\" Carney is pushing an AI 'technology stability board' modelled on the Financial Stability Board, while host Donald Trump keeps rejecting guardrails, so a binding deal looks unlikely.",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
+ },
+ "number_of_day": {
+  "value": "77%",
+  "label": "Share of the 110 Software Finland member companies that expect revenue to grow in the next six months; 47% plan to hire and only 8% to cut staff.",
+  "source": "Yle",
+  "url": "https://yle.fi/a/74-20261691"
+ },
+ "news": [
+  {
+   "tag": "MODELS · OPENAI",
+   "headline": "Simon Willison: GPT-6.3 Astra is a beast at video and 3D, and it does it with code",
+   "summary": "Two days after launch, Willison digs into why Astra's animations look so good. With Sora retired, it builds videos by writing code around reference images from ChatGPT's image tool. One twist: ChatGPT memory quietly fed his pelican-on-a-bicycle habit into the prompt.",
+   "source": "Simon Willison's Weblog",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+  },
+  {
+   "tag": "FINLAND · AGENTS",
+   "headline": "Finnish shops let AI agents buy things, but OP and Nordea forbid giving them your bank credentials",
+   "summary": "HS asked S Group, Gigantti and Verkkokauppa.com: none block shopping agents like Meta's Muse, which launched in Finland this week (S Group: possible \"in principle\", but not supported). The banks are the catch: OP Pohjola and Nordea ban handing bank IDs to an agent.",
+   "source": "Helsingin Sanomat",
+   "url": "https://www.hs.fi/visio/art-2000012471350.html"
+  },
+  {
+   "tag": "FINLAND · JOBS",
+   "headline": "Almost half of Finnish CS students expect AI to cause mass unemployment",
+   "summary": "A TEK report says 47% of computer science students believe it. Supercell-founded Hive is rebuilding its teaching around agents doing most of the coding. Software Finland's Rasmus Roiha blames the economy, not AI, and expects hiring to pick up by summer.",
+   "source": "Yle",
+   "url": "https://yle.fi/a/74-20261691"
+  },
+  {
+   "tag": "AI · SOUTH KOREA",
+   "headline": "South Korea launches 'AI for All', a free government-backed rival to ChatGPT, on Tuesday",
+   "summary": "Built with SK Telecom, KT and Kakao on domestic models, it handles stock prices, benefits applications and even train bookings. The minister claims nearly 90% of paid foreign services; Artificial Analysis scores the models 8–11 on its index against 65 for Anthropic's best.",
+   "source": "Reuters",
+   "url": "https://www.streetinsider.com/Reuters/South+Korea+to+launch+free+homegrown+AI+service+in+challenge+to+foreign+rivals/27468850.html"
+  }
+ ],
+ "x_posts": [
+  {
+   "name": "Simon Willison",
+   "handle": "@simonw",
+   "time": "Mon 02:51",
+   "text": "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work",
+   "why": "A neat pattern: let your coding agent record a demo video of what it built, from a simple YAML storyboard.",
+   "likes": 143,
+   "reposts": 10,
+   "url": "https://x.com/simonw/status/2132277146353860683"
+  },
+  {
+   "name": "Ethan Mollick",
+   "handle": "@emollick",
+   "time": "Mon 05:04",
+   "text": "I fed drone footage of a construction site into 6.3 Astra & asked it to determine needed changes to safety policy  and annotate the video.\n\nThe visual understanding was impressively high. And I did not expect it to do things like add inset zooms to illustrate potential problems.",
+   "why": "A real-world test of Astra's native video understanding, beyond benchmarks.",
+   "likes": 176,
+   "reposts": 5,
+   "url": "https://x.com/emollick/status/2132310765893759469"
+  },
+  {
+   "name": "dax",
+   "handle": "@thdxr",
+   "time": "Mon 06:25",
+   "text": "the LLMs are able to create some pretty complicated software in a language they have never seen before\n\nof course would be better to not have to sideload a language tutorial in every session\n\nbut makes you rethink what \"good for agents\" even means",
+   "why": "If agents can learn a brand-new language from a tutorial in context, 'agent-friendly' tech may matter less than we think.",
+   "likes": 164,
+   "reposts": 2,
+   "url": "https://x.com/thdxr/status/2132331205341180371"
+  },
+  {
+   "name": "dax",
+   "handle": "@thdxr",
+   "time": "Mon 02:37",
+   "text": "initially when we decided to spin out psychoscript from opencode we thought it was just a fun thing to do\n\nbut it’s crazy how many new things it unlocked for us\n\njs is a great language to embed and it was just too hard to embed it before",
+   "why": "A small note from the opencode team on why making JS easy to embed opened up new things for them.",
+   "likes": 281,
+   "reposts": 2,
+   "url": "https://x.com/thdxr/status/2132273623981285536"
+  }
+ ],
+ "writers_corner": {
+  "category": "History",
+  "writer": "Bret Devereaux",
+  "publication": "A Collection of Unmitigated Pedantry",
+  "date": "Fri 11 Dec",
+  "title": "Fireside Friday, December 11, 2026 (On ‘Western Civilization’)",
+  "take": "Devereaux says 'western civilization' has become too slippery to use, and pulls out the honest strands under it: a shared farming-and-state tradition, kindred Greco-Latin and Arabic-Persian cultures, and liberal politics.",
+  "quote": "What frustrates me most here is that there are useful historical ideas buried under this pile of rubble.",
+  "url": "https://acoup.blog/2026/12/11/fireside-friday-december-11-2026-on-western-civilization/",
+  "read_note": "11-min read",
+  "feed_url": "https://acoup.blog/feed/"
+ },
+ "footer": "Compiled 13 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
