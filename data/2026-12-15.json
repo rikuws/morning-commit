@@ -1,0 +1,114 @@
+{
+ "paper_name": "The Morning Commit",
+ "tagline": "AI · dev tools · tech — a two-minute read",
+ "edition": "Tampere edition",
+ "issue_no": "No. 68",
+ "date_long": "Tuesday, 15 December 2026",
+ "date_slug": "2026-12-15",
+ "lead": {
+  "kicker": "AGENTS · OPENAI",
+  "headline": "OpenAI's Skydive drives your Mac by voice in real time, over 10× faster than ChatGPT's old computer use",
+  "summary": "Launched Sunday in the ChatGPT macOS app, Skydive watches your screen and clicks, types and moves between apps while you talk, and you can interrupt and redirect it mid-task. It can also draw overlays on screen to show what it's doing or where to click. Instead of the old screenshot-act-screenshot loop, it streams a live feed of the desktop and your voice, so it can start before you've finished the sentence. The catch for us: Pro users in the EEA, UK and Switzerland have to wait; Business Premium seats get it everywhere, and Windows is coming 'soon'.",
+  "source": "OpenAI",
+  "url": "https://openai.com/index/meet-skydive"
+ },
+ "number_of_day": {
+  "value": "1 117",
+  "label": "Complaints about the Finnish police to the Parliamentary Ombudsman by the end of November, against 958 in all of last year. The National Police Board says AI may be lowering the bar for writing them.",
+  "source": "Yle",
+  "url": "https://yle.fi/a/74-20262346"
+ },
+ "news": [
+  {
+   "tag": "AGENTS · GOOGLE",
+   "headline": "Google's new Gemini agent runs your errands in one continuous conversation, for free",
+   "summary": "A new Agent tab in the Gemini app surfaces urgent mail, juggles Google Calendar, drafts Gmail replies, compares prices and can call businesses in the background. It starts in the US, Canada, Australia and South Korea; agentic Gemini Live, with camera and screen sharing, goes global in 70+ languages.",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
+  {
+   "tag": "OPEN MODELS · DEEPSEEK",
+   "headline": "DeepSeek V4.1-Flash-1214 adds computer use and parallel tool calls, as MIT-licensed open weights",
+   "summary": "It runs inside DeepSeek Harness, Codex, Claude Code and OpenCode, and DeepSeek reports 61.1 on Terminal Bench 4.1 (GPT-6.3 Astra: 67.3, on OpenAI's own setup) and 83.3 on an OSWorld V2.1 subset. It was trained on both Nvidia GPUs and Huawei Ascend chips.",
+   "source": "AI Atlas",
+   "url": "https://atlas.prashish.com/daily/2026-12-14"
+  },
+  {
+   "tag": "CODING AGENTS · OPEN SOURCE",
+   "headline": "Sakana open-sources Sakana Code, a coding agent built to evolve together with its Fugu Max v2 model",
+   "summary": "The engine and CLI are Apache 2.0 on GitHub, with a macOS desktop app and a CLI for macOS and Linux. Fugu Max v2 is the default model and costs $1.0 / $4.5 per million input/output tokens through Sakana's API. Sakana's pitch: open the harness so model and harness can improve each other.",
+   "source": "Sakana AI",
+   "url": "https://sakana.ai/sakana-code-release/"
+  },
+  {
+   "tag": "FINLAND · SECURITY",
+   "headline": "Finnish Customs says an AI-assisted attacker broke into two of its image banks",
+   "summary": "In the November intrusion the attacker downloaded photos and user data from two image banks run by an outside supplier, mostly Customs' own staff data. Customs says customer data wasn't put at risk. It has filed a criminal complaint and the image banks are back online.",
+   "source": "Yle",
+   "url": "https://yle.fi/a/74-20262221"
+  }
+ ],
+ "x_posts": [
+  {
+   "name": "Ethan Mollick",
+   "handle": "@emollick",
+   "time": "Tue 01:03",
+   "text": "AI worries that used to be a big deal that have shrunk in importance with the latest models and harnesses: managing the context window, RAG, managing memories, hallucinations, knowledge cutoffs, structured outputs...\n\nMuch of AI expertise was us compensating for weaker models.",
+   "why": "A good gut check for anyone still spending most of their effort on RAG and prompt plumbing.",
+   "likes": 566,
+   "reposts": 28,
+   "url": "https://x.com/emollick/status/2132612411911979127"
+  },
+  {
+   "name": "swyx",
+   "handle": "@swyx",
+   "time": "Tue 03:06",
+   "text": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed",
+   "why": "A one-line reminder of how fast computer use went from too slow to Skydive.",
+   "likes": 131,
+   "reposts": 1,
+   "url": "https://x.com/swyx/status/2132643502832169199"
+  },
+  {
+   "name": "Alex Albert",
+   "handle": "@alexalbert__",
+   "time": "Tue 02:38",
+   "text": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark\n\nSoon it'll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing",
+   "why": "Anthropic's Alex Albert on where live camera agents are heading: real-time coaching for hands-on skills.",
+   "likes": 83,
+   "reposts": 4,
+   "url": "https://x.com/alexalbert__/status/2132636504531046574"
+  },
+  {
+   "name": "dax",
+   "handle": "@thdxr",
+   "time": "Tue 05:41",
+   "text": "got most of the system designed and implemented\n\n- reproducible builds\n- use any specific version\n- central package repo with decentralized publishing\n- programmable package defs in js\n\n3.4mb native binary written in blood",
+   "why": "The opencode co-creator's build log for a new package manager: a short feature list that reads like a design spec.",
+   "likes": 189,
+   "reposts": 1,
+   "url": "https://x.com/thdxr/status/2132682440724652159"
+  }
+ ],
+ "quick_hit": {
+  "label": "Quick hit",
+  "text": "OpenCode is testing a persistent JavaScript REPL, built on its spun-out Psychoscript interpreter, so an agent can write a helper once and reuse it for the rest of the session.",
+  "source": "The New Stack",
+  "url": "https://thenewstack.io/opencode-persistent-javascript-repl/"
+ },
+ "inspiration": {
+  "title": "Vase",
+  "creator": "Thorvald Bindesbøll",
+  "year": "1900",
+  "caption": "Danish silver from an architect turned designer, a key figure in modern European design who is still little known outside Denmark.",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2001.94/2001.94_web.jpg",
+  "width": 744,
+  "height": 893,
+  "image_alt": "A silver vase by Thorvald Bindesbøll, Copenhagen, 1900",
+  "credit": "The Cleveland Museum of Art",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_url": "https://clevelandart.org/art/2001.94"
+ },
+ "footer": "Compiled 15 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
