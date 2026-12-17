@@ -1,0 +1,114 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 70",
+  "date_long": "Thursday, 17 December 2026",
+  "date_slug": "2026-12-17",
+  "lead": {
+    "kicker": "CODING AGENTS · ACQUISITION",
+    "headline": "Replit buys Cline, and Cline's paid credits and ClinePass end on 15 January",
+    "summary": "Replit has acquired Cline, the open-source coding agent with over 15 million downloads and more than 100,000 daily active users. It is Replit's fourth and largest acquisition, and the whole Cline team joins right away. Replit pitches it as adding on-prem, bring-your-own-model agents next to its own Cloud Agents for enterprises. Cline stays open source, but new sign-ups closed on 16 December, ClinePass won't auto-renew, and existing credits and subscriptions work only until 15 January 2027. ClinePass users get a free month of Replit Pro.",
+    "source": "Replit / Cline",
+    "url": "https://replit.com/news/replit-acquires-cline"
+  },
+  "number_of_day": {
+    "value": "100+",
+    "label": "Zero-days that five security researchers and research groups reported after only 48 hours with Google's new Gemini Titanium model.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  "news": [
+    {
+      "tag": "SECURITY · GOOGLE",
+      "headline": "Google's Gemini Titanium is a locked-down cyber model, and it found 140 unknown Chromium bugs",
+      "summary": "Titanium is Google DeepMind's frontier cyber-defence model, available only to vetted partners through a new, tighter Fairwind Beacon tier. Google says that on Chromium it found 5× more verified vulnerabilities than competing models in its class, including 140 previously unknown ones, and wrote better patches than other leading models in over 97% of cases.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "tag": "OPEN WEIGHTS · PERPLEXITY",
+      "headline": "Perplexity open-sources Hydra 1 Flash, a 321B research model built to work in agent teams",
+      "summary": "An MIT-licensed MoE (8 of 288 experts active) post-trained from GLM-5.3-Flash with pure RL. Peers share weights and coordinate over a shared message board. On Perplexity's WANDR benchmark, going from one agent to four raised mean reward from 65.5% to 80.6% and cut modeled latency from 97 to 69 minutes. Weights are on Hugging Face, with a Rust harness on GitHub.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash"
+    },
+    {
+      "tag": "DEV TOOLS · CLAUDE",
+      "headline": "Claude API gets a Rust SDK, and MCP tunnels reach private networks on Enterprise",
+      "summary": "Anthropic's 16 December changelog adds a public-beta Rust SDK with typed requests and responses, makes OpenTelemetry tracing for the Claude Platform generally available, and makes MCP tunnels GA on Claude Enterprise, so Claude can reach MCP servers inside your own network.",
+      "source": "Claude changelog",
+      "url": "https://claude.com/changelog"
+    },
+    {
+      "tag": "FINLAND · POLICY",
+      "headline": "36 countries back the Finland–Norway AI safety appeal at the UN, but the US and China stay out",
+      "summary": "Norway spoke for the group at the UN General Assembly, the first joint statement from the countries behind the appeal Stubb and Støre launched in September. They want mandatory testing of the most advanced models, independent evaluation and shared reporting of serious incidents. Germany, France and Canada have joined.",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262667"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "dax",
+      "handle": "@thdxr",
+      "time": "Thu 05:32",
+      "text": "i’ve been trying to articulate an observation and i think this explains it\n\nwe’ve been so confused as to why people with unlimited tokens produce so little for the world\n\nit kind of feels like they’re so ai pilled they fall back into a form of procrastination “why bother doing…",
+      "why": "A sharp builder's take: endless tokens don't ship anything if being AI-pilled turns into a reason to wait.",
+      "likes": 566,
+      "reposts": 17,
+      "url": "https://x.com/thdxr/status/2133404910792114561"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "time": "Thu 03:59",
+      "text": "The \"data is the new oil\" phase of pre-LLM machine learning (back when we called that AI) really created a mental block in organizations\n\nI think a lot of companies continue believe their own data is a bigger source of competitive advantage than it actually is in the age of LLMs",
+      "why": "Worth bringing to client conversations: your own data may be a smaller moat than people assume.",
+      "likes": 505,
+      "reposts": 22,
+      "url": "https://x.com/emollick/status/2133381635244687798"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "@emollick",
+      "time": "Thu 04:17",
+      "text": "I think being AGI-pilled may be less important for company leaders than being Bitter Lesson-pilled. If you aren't AGI-pilled, you may miss out on taking advantage of the benefits of AI, but you make a lot of bad investments if you aren't sufficiently Bitter Lesson-pilled.",
+      "why": "A useful frame: general methods plus more compute keep beating bespoke cleverness, so plan your bets around that.",
+      "likes": 382,
+      "reposts": 29,
+      "url": "https://x.com/emollick/status/2133386071035826313"
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "@rauchg",
+      "time": "Wed 23:34",
+      "text": "Making the fastest deployment infrastructure in the world pushes us to improve the entire stack. Here's our writeup on diagnosing, patching and contributing a fix to the Linux kernel",
+      "why": "A rare deep-infra story: Vercel chasing a performance problem all the way down into a kernel patch.",
+      "likes": 175,
+      "reposts": 5,
+      "url": "https://x.com/rauchg/status/2133314906212745528"
+    }
+  ],
+  "quick_hit": {
+    "label": "Quick hit",
+    "text": "Amazon and Microsoft have joined the White House's voluntary AI safety accord, which Google, Anthropic, Meta, OpenAI, Nvidia and SpaceX's AI unit signed in September.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+  },
+  "inspiration": {
+    "title": "Sculptress",
+    "creator": "Eugène Grasset",
+    "year": "1897",
+    "caption": "An Art Nouveau allegory of Sculpture made for an 1898 exhibition poster. Only the black lines were printed, and the colour was added by hand through stencils.",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1986.136/1986.136_web.jpg",
+    "width": 634,
+    "height": 900,
+    "image_alt": "Art Nouveau lithograph of a woman in a flowing robe carving a sculpture, with flat stencilled colours",
+    "credit": "The Cleveland Museum of Art",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://clevelandart.org/art/1986.136"
+  },
+  "footer": "Compiled 17 Dec 2026, ~08:00 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
