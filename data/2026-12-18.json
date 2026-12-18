@@ -1,0 +1,112 @@
+{
+  "paper_name": "The Morning Commit",
+  "tagline": "AI · dev tools · tech — a two-minute read",
+  "edition": "Tampere edition",
+  "issue_no": "No. 71",
+  "date_long": "Friday, 18 December 2026",
+  "date_slug": "2026-12-18",
+  "lead": {
+    "kicker": "OPEN WEIGHTS · MISTRAL",
+    "headline": "Mistral previews Mistral 5 Nano and Flash, open-weight models co-trained with Nvidia",
+    "summary": "Mistral AI has released previews of Mistral 5 Nano (95B total, 7B active) and Mistral 5 Flash (422B total, 24B active), officially dubbed the 'NemoChonks' and pre-trained with Nvidia's Nemotron team. Nano fits on a single Hopper GPU and costs $0.105 / $0.30 per million input/output tokens; Flash scores 40.4 on the Artificial Analysis Intelligence Index at $0.21 / $0.60, putting both in the top five open-weight models overall. Weights are on Hugging Face under a modified MIT licence that stays free unless you are a large company or model hoster.",
+    "source": "Mistral AI",
+    "url": "https://mistral.ai/news/mistral-5/"
+  },
+  "number_of_day": {
+    "value": "7B",
+    "label": "Active parameters in Mistral 5 Nano (out of 95B total) — small enough to run on a single Nvidia Hopper GPU while landing in the top five open-weight models on the Artificial Analysis Intelligence Index.",
+    "source": "Mistral AI",
+    "url": "https://mistral.ai/news/mistral-5/"
+  },
+  "news": [
+    {
+      "tag": "REAL-TIME AI · THINKING MACHINES",
+      "headline": "Thinking Machines Lab opens a public preview of Inkling Interaction, its real-time voice and screen model",
+      "summary": "Mira Murati's startup released a limited U.S. web preview of Inkling Interaction, a continuous voice, video and screen-sharing model that listens and speaks at the same time, decides when to jump in or stay quiet, and hands heavier tasks to background agents mid-conversation. Demos include a Brilliant math tutor that nudges a student through an equation and a spoken idea turning into a chart, 3D model and web page at once.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
+    {
+      "tag": "CODING AGENTS · DEV TOOLS",
+      "headline": "Claude Code 2.1.352, Codex 0.179 and ADK 1.40 tighten agent tool permissions",
+      "summary": "Three harness releases on 17–18 December push guardrails down to individual tool inputs. Claude Code 2.1.352 lets deny/ask rules match a single MCP parameter (such as a GitHub repo pattern) and adds managed pluginRedirects. Codex 0.179 requires a fresh approval before retrying a sandboxed command unsandboxed and preserves read-only rules across symlinks. Google's ADK Python 1.40 adds SSRF host validation and redirect blocking to its web tools.",
+      "source": "AICassindra",
+      "url": "https://aicassindra.com/research/2026/12/18/framework-watch-adk-python-1-40-ssrf-codex-0-179-claude-code-2-1-352.html"
+    },
+    {
+      "tag": "DESKTOP · ANTHROPIC",
+      "headline": "Claude's desktop app adds Quick Write, letting you dictate into almost any app",
+      "summary": "Anthropic rolled out Quick Write in beta across Mac, Windows and Linux: click a text field in another app or website, hold a shortcut to dictate straight into it, or use a second shortcut to ask Claude to draft text in place. It skips terminals and password fields, works on all tiers including Free, and doesn't store audio or train on dictations. Mobile apps also gain live out-loud translation in beta.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+    },
+    {
+      "tag": "NORDICS · STARTUPS",
+      "headline": "Nordic startup KIME raises €5.8M to help brands market directly to AI agents",
+      "summary": "Copenhagen- and Stockholm-based KIME closed a €5.8M seed round led by Seed Capital, with PSV Tech, Nordic Makers and King founder Riccardo Zacconi joining. The team calls its category Business-to-Agent (B2A): diagnosing why AI assistants recommend a competitor instead of your brand, and using agents to act on those gaps.",
+      "source": "Tech.eu",
+      "url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/"
+    }
+  ],
+  "x_posts": [
+    {
+      "name": "dax",
+      "handle": "@thdxr",
+      "time": "Thu 23:32",
+      "text": "a few months ago i told the team instead of being a team making a coding agent, let's instead try to be the team best at using them\n\njust in time for a dozen companies to become coding agent companies",
+      "why": "Sharp timing right after Replit bought Cline: mastering the harness may beat building yet another one.",
+      "likes": 862,
+      "reposts": 10,
+      "url": "https://x.com/thdxr/status/2133676718288220468"
+    },
+    {
+      "name": "swyx",
+      "handle": "@swyx",
+      "time": "Fri 03:57",
+      "text": "thinky is the most exciting american neolab rn.\n\nonly neolab shipping interaction model apis right after gemini live duplex and openai skydive.\n\ni am completely obsessed by how @miramurati and @soumithchintala are somehow fighting with labs 100x their size and funding",
+      "why": "Context on today's Thinking Machines preview: real-time interaction models are the new frontier race.",
+      "likes": 213,
+      "reposts": 5,
+      "url": "https://x.com/swyx/status/2133743419722019090"
+    },
+    {
+      "name": "Theo - t3.gg",
+      "handle": "@theo",
+      "time": "Fri 07:27",
+      "text": "\"Compaction\" is a concept that should never have leaked into user land",
+      "why": "Every Claude Code, Codex and Cursor user immediately feels this: context-window plumbing shouldn't be UX.",
+      "likes": 203,
+      "reposts": 2,
+      "url": "https://x.com/theo/status/2133796358545088932"
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "@rauchg",
+      "time": "Fri 01:55",
+      "text": "Vercel Workflows can now capture infinitely complex and long sequences, like agent runs. … With our new QuickJS snapshotting tech, a match can…",
+      "why": "QuickJS snapshotting for durable, long-running agent runs — worth watching if you build stateful workflows.",
+      "likes": 103,
+      "reposts": 12,
+      "url": "https://x.com/rauchg/status/2133712718234583402"
+    }
+  ],
+  "writers_corner": {
+    "category": "Design",
+    "writer": "John Andrews",
+    "publication": "The Creative Independent",
+    "date": "Wed 16 Dec",
+    "title": "On carving out space to create",
+    "take": "The Brooklyn musician and frame-by-frame painter talks about funding creative work with seasonal park jobs, keeping a DIY ethos from skateboarding, and learning by trial and error.",
+    "quote": "With skateboarding, you’re making everything that you need. It’s DIY. If you need a ramp, you’re going to build a ramp.",
+    "url": "https://thecreativeindependent.com/people/musician-and-animator-john-andrews-on-carving-out-space-to-create/",
+    "read_note": "10-min interview",
+    "feed_url": "https://thecreativeindependent.com/feed.xml"
+  },
+  "quick_hit": {
+    "label": "Quick hit",
+    "text": "Mikkeli-based Lyyli AI raised a €160,000 pre-seed round led by Gorilla Capital to scale its governed AI communications platform in Finland and prepare for international expansion.",
+    "source": "Lyyli AI",
+    "url": "https://www.lyyli.ai/blog/lyyli-ai-pre-seed-funding-2026"
+  },
+  "footer": "Compiled 18 Dec 2026, ~07:55 Helsinki time. X posts come from one X search (last ~24 h, known builders) and news from open web sources. Times are in Helsinki time."
+}
